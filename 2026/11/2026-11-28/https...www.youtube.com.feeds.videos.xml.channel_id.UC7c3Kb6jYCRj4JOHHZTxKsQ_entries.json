@@ -1,0 +1,29 @@
+[
+    {
+        "age": null,
+        "album": "",
+        "author": "GitHub",
+        "bookmarked": false,
+        "comments": [],
+        "date_created": "2026-11-28T13:50:37.924572+00:00",
+        "date_dead_since": null,
+        "date_published": "2026-11-28T13:00:23+00:00",
+        "description": "AI helps you build fast, but it doesn't just write code. It also picks packages, and every package joins your supply chain. In this Security in 60 Seconds short, Carlin Cherry explains how to treat AI-picked packages like any new dependency: check that they're real, who maintains them, which versions you're getting, and what the AI is pulling in. Let tools like the GitHub package firewall keep known vulnerabilities out of your code, and keep Dependabot alerts on to detect new ones. AI changes who picks the package, but it doesn't change who's responsible for it.\n\nLearn more about Dependabot alerts: https://docs.github.com/en/code-security/concepts/supply-chain-security/dependabot-alerts\n\nMusic credits:\nahpook: https://ahpook.bandcamp.com/track/a\n\n#Security #AI #GitHub\n\nStay up-to-date on all things GitHub by connecting with us:\n\nYouTube: https://gh.io/subgithub\nBlog: https://github.blog\nX: https://twitter.com/github\nLinkedIn: https://linkedin.com/company/github\nInsider newsletter: htt",
+        "id": 6836498,
+        "language": "en",
+        "link": "https://www.youtube.com/shorts/3shsewMwDV0",
+        "manual_status_code": 0,
+        "page_rating": 27,
+        "page_rating_contents": 86,
+        "page_rating_visits": 0,
+        "page_rating_votes": 0,
+        "permanent": false,
+        "source__id": 1005,
+        "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC7c3Kb6jYCRj4JOHHZTxKsQ",
+        "status_code": 0,
+        "tags": [],
+        "thumbnail": "https://i4.ytimg.com/vi/3shsewMwDV0/hqdefault.jpg",
+        "title": "Security in 60 Seconds: AI and Your Dependencies",
+        "vote": 0
+    }
+]

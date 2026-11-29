@@ -1,0 +1,29 @@
+[
+    {
+        "age": null,
+        "album": "",
+        "author": "John Hammond",
+        "bookmarked": false,
+        "comments": [],
+        "date_created": "2026-11-28T19:33:53.652583+00:00",
+        "date_dead_since": null,
+        "date_published": "2026-11-28T17:46:27+00:00",
+        "description": "I've been pushing this Minecraft security research project quite a bit further. There's now real infrastructure behind the experiment, and we're working out how to make the game interface useful for malware research.\n\nWatch the full video: https://youtu.be/xGpIgLJ9ZIM?si=3JkaIqMl1m8ReQa_",
+        "id": 6836582,
+        "language": "en",
+        "link": "https://www.youtube.com/shorts/n8V1TlUGGc4",
+        "manual_status_code": 0,
+        "page_rating": 27,
+        "page_rating_contents": 86,
+        "page_rating_visits": 0,
+        "page_rating_votes": 0,
+        "permanent": false,
+        "source__id": 959,
+        "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCVeW9qkBjo3zosnqUbG7CFw",
+        "status_code": 0,
+        "tags": [],
+        "thumbnail": "https://i3.ytimg.com/vi/n8V1TlUGGc4/hqdefault.jpg",
+        "title": "Minecraft Malware Lab",
+        "vote": 0
+    }
+]

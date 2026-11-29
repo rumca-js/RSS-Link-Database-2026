@@ -1,0 +1,29 @@
+[
+    {
+        "age": null,
+        "album": "",
+        "author": "TechHut",
+        "bookmarked": false,
+        "comments": [],
+        "date_created": "2026-11-28T21:59:26.657436+00:00",
+        "date_dead_since": null,
+        "date_published": "2026-11-28T19:36:35+00:00",
+        "description": "Sponsored by Fing. Get Fing Professional with my link and discount code: https://app.fing.com/account/subscribe/cart?promo_code=BRANDON30PRO&interval=year&product=professional\n\nIn this one we're checking out ZimaOS, arguably the most user-friendly NAS and home server OS you can go with. After a quick tour of the ZimaCube 2 it ships on, I reset the whole thing and set it up from scratch: RAID pools, file shares, Docker apps from the App Store, an Ubuntu VM, backups, pricing and the new Photos app. It was CasaOS when I last looked at it over a year ago, so there's a lot that's new.\n\nLinks:\nZimaOS on GitHub: https://github.com/IceWhaleTech/ZimaOS\nZimaCube 2 and ZimaOS: https://www.zimaspace.com/\nMy ZimaCube Pro video: https://www.youtube.com/watch?v=pnQHE4TOrIc\nMy first look at ZimaOS: https://www.youtube.com/watch?v=SO6_auomzZg\n\n\ud83c\udfc6 FOLLOW TECHHUT\nX (Twitter): https://bit.ly/twitter-techhut\nMASTODON: https://bit.ly/mastodon-techhut\nBlueSky: https://bsky.app/profile/techhut.bsky.social\nINS",
+        "id": 6836599,
+        "language": "en",
+        "link": "https://www.youtube.com/watch?v=9n8DwurFYJQ",
+        "manual_status_code": 0,
+        "page_rating": 27,
+        "page_rating_contents": 86,
+        "page_rating_visits": 0,
+        "page_rating_votes": 0,
+        "permanent": false,
+        "source__id": 430,
+        "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCjSEJkpGbcZhvo0lr-44X_w",
+        "status_code": 0,
+        "tags": [],
+        "thumbnail": "https://i2.ytimg.com/vi/9n8DwurFYJQ/hqdefault.jpg",
+        "title": "Home Server made EASY - ZimaOS",
+        "vote": 0
+    }
+]
