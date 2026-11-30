@@ -1,0 +1,29 @@
+[
+    {
+        "age": null,
+        "album": "",
+        "author": "CodeWithHarry",
+        "bookmarked": false,
+        "comments": [],
+        "date_created": "2026-11-29T19:42:57.404252+00:00",
+        "date_dead_since": null,
+        "date_published": "2026-11-29T18:44:28+00:00",
+        "description": "Understand ALL core AI concepts in 1 complete video from Alan Turing (1950) and Machine Learning (with live Python scikit-learn code) to Deep Learning, Neural Networks, Transformers, LLMs, RAG, Reasoning Models, AI Agents, MCP & a complete 2026 AI Roadmap! No boring blackboard theory,  pure visual animations, desi analogies, and real engineering intuition.\n\n\u27a1 Ultimate Job-Ready Data Science Course (Python, NumPy, Pandas, ML & more): https://www.codewithharry.com/courses/the-ultimate-job-ready-data-science-course\n\u27a1 Live scikit-learn Code is in pinned comment(loan_demo.py shown at 28:44) \n\u27a1 Website: https://www.codewithharry.com\n\n---\n\nTimestamps / Chapters:\n00:00 Introduction\n02:15 Chapter 1: What is AI?\n06:41 Chapter 2: AI vs ML vs Deep Learning vs GenAI\n09:52 Chapter 3: How ML Works?\n15:11 Chapter 4: Supervised Learning\n21:30 Chapter 5: Unsupervised Learning\n25:25 Chapter 6: Reinforcement Learning\n28:12 MiniProject: ML Code Demo in Python (scikit-learn)\n30:09 Chapter 7: Deep Learning ",
+        "id": 6836833,
+        "language": "en",
+        "link": "https://www.youtube.com/watch?v=CLn76c8ESq4",
+        "manual_status_code": 0,
+        "page_rating": 27,
+        "page_rating_contents": 86,
+        "page_rating_visits": 0,
+        "page_rating_votes": 0,
+        "permanent": false,
+        "source__id": 991,
+        "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCeVMnSShP_Iviwkknt83cww",
+        "status_code": 0,
+        "tags": [],
+        "thumbnail": "https://i4.ytimg.com/vi/CLn76c8ESq4/hqdefault.jpg",
+        "title": "All AI Concepts in One Video (Animated) | Zero to Transformers & LLMs",
+        "vote": 0
+    }
+]

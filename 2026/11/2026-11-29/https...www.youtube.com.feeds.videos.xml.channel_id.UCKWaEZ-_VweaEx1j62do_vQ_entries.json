@@ -1,0 +1,29 @@
+[
+    {
+        "age": null,
+        "album": "",
+        "author": "IBM Technology",
+        "bookmarked": false,
+        "comments": [],
+        "date_created": "2026-11-29T14:11:10.972198+00:00",
+        "date_dead_since": null,
+        "date_published": "2026-11-29T12:00:11+00:00",
+        "description": "Learn more about AI Agent Security here \u2192 https://ibm.biz/~JDbockFpM\n\nGiving AI agents more access also creates more risk. Legare Kerrison explains how sandboxes protect AI agents with default-deny policies, secret isolation, and access controls. Learn how sandboxing limits prompt injection and protects production systems.\n\n 00:00 \u2013 See Why Powerful AI Agents Create Security Risk\n 00:30 \u2013 Understand Prompt Injection Against AI Agents\n 00:56 \u2013 Sandbox AI Agents with Policy Controls\n 01:32 \u2013 Restrict Agent Access with Default Deny\n 02:14 \u2013 Protect AI Agent Secrets and Credentials\n 03:14 \u2013 Enforce AI Agent Policies with a Supervisor\n 04:10 \u2013 Manage Agent Sandboxes from a Gateway\n 04:35 \u2013 Deploy Sandboxes Across Containers and Kubernetes\n 05:00 \u2013 Monitor and Update AI Agent Policies\n 05:36 \u2013 Keep AI Agents Inside Their Security Boundary\n\nAI news moves fast. Sign up for a monthly newsletter for AI updates from IBM \u2192 https://ibm.biz/~S3VGsFF1f\n\nAI was used in the creation of the transcript ",
+        "id": 6836724,
+        "language": "en",
+        "link": "https://www.youtube.com/watch?v=iR4Cy-RURbo",
+        "manual_status_code": 0,
+        "page_rating": 27,
+        "page_rating_contents": 86,
+        "page_rating_visits": 0,
+        "page_rating_votes": 0,
+        "permanent": false,
+        "source__id": 432,
+        "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCKWaEZ-_VweaEx1j62do_vQ",
+        "status_code": 0,
+        "tags": [],
+        "thumbnail": "https://i2.ytimg.com/vi/iR4Cy-RURbo/hqdefault.jpg",
+        "title": "Why AI Agents Need Sandboxes for Security & Access Control",
+        "vote": 0
+    }
+]
