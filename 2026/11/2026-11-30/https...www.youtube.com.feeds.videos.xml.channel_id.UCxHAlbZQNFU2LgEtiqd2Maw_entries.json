@@ -1,0 +1,29 @@
+[
+    {
+        "age": null,
+        "album": "",
+        "author": "C++ Weekly With Jason Turner",
+        "bookmarked": false,
+        "comments": [],
+        "date_created": "2026-11-30T17:56:23.834289+00:00",
+        "date_dead_since": null,
+        "date_published": "2026-11-30T16:29:54+00:00",
+        "description": "\u261f\u261f Awesome T-Shirts! Sponsors! Books! \u261f\u261f\n\nC++ Best Practices Workshops Near You:\n\nPreview: https://youtu.be/Ipr6ntCAm9A \nSep 12-13 (Aurora, CO): https://cppcon.org/class-2026-best-practices/ \nSep 21-22 (Kongsberg, NO): https://ndctechtown.com/tickets\nOct 14 (Breda, NL): https://cppunderthesea.nl/#workshops\n\nCLion is the JetBrains IDE for professional C and C++ development on Windows, Linux, and macOS. Run your agents, review every change they make, and decide what ships. CLion\u2019s code engine resolves every usage, dependency, and type, so you and your agents can navigate and refactor safely. Use the compiler, build system, and debugger you already have, with built-in cross-compilation and on-chip debugging for embedded work. Check out all the details and give it a try today!\n\nEpisode details: https://github.com/lefticus/cpp_weekly/issues/539\nC++Now 2018 - Initializer Lists Are Broken, Let's Fix Them - https://www.youtube.com/watch?v=sSlmmZMFsXQ\n\nT-SHIRTS AVAILABLE!\n\n\u25ba The best C++ T-Shi",
+        "id": 6837190,
+        "language": "en",
+        "link": "https://www.youtube.com/watch?v=aRsgcgGW-BY",
+        "manual_status_code": 0,
+        "page_rating": 27,
+        "page_rating_contents": 86,
+        "page_rating_visits": 0,
+        "page_rating_votes": 0,
+        "permanent": false,
+        "source__id": 48,
+        "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCxHAlbZQNFU2LgEtiqd2Maw",
+        "status_code": 0,
+        "tags": [],
+        "thumbnail": "https://i2.ytimg.com/vi/aRsgcgGW-BY/hqdefault.jpg",
+        "title": "C++ Weekly - Ep 561 - emplace_back, initializer_lists, and reserve",
+        "vote": 0
+    }
+]

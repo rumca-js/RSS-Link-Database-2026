@@ -1,0 +1,29 @@
+[
+    {
+        "age": null,
+        "album": "",
+        "author": "ACCU Conference",
+        "bookmarked": false,
+        "comments": [],
+        "date_created": "2026-11-30T14:13:15.642454+00:00",
+        "date_dead_since": null,
+        "date_published": "2026-11-30T13:02:56+00:00",
+        "description": "ACCU Membership: https://tinyurl.com/ydnfkcyn\n---\n\nProcessor Design and Memory Models - Ofek Shilon - ACCU 2026\n---\n\nstd::atomic and std::memory_order are utterly opaque abstractions. It feels like they were put in place to hide some monstrosity that is too complex for mortals to comprehend, and inevitably when trying to understand the underlying reality, the explanations end with 'the processor does weird things' and 'you can think about it as if...'.\n\nWell, 'think about it as if' no more. In this talk we'll present the gory and wonderful mechanics of cache coherence protocols, write buffers and invalidation queues. We'll explain how modern hardware design makes different cores have different views of memory, and what the instructions for fence and read-modify-write do exactly - for both x86/64 and ARM/RISC-V.\n\nIf time permits, we'll discuss futexes and OS-managed synchronization primitives, and how they are implemented in terms of atomics and fences. This is an advanced low-level ta",
+        "id": 6837081,
+        "language": "en",
+        "link": "https://www.youtube.com/watch?v=S_kAMFzg__M",
+        "manual_status_code": 0,
+        "page_rating": 27,
+        "page_rating_contents": 86,
+        "page_rating_visits": 0,
+        "page_rating_votes": 0,
+        "permanent": false,
+        "source__id": 421,
+        "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCJhay24LTpO1s4bIZxuIqKw",
+        "status_code": 0,
+        "tags": [],
+        "thumbnail": "https://i4.ytimg.com/vi/S_kAMFzg__M/hqdefault.jpg",
+        "title": "Processor Design and Memory Models - Ofek Shilon - ACCU 2026",
+        "vote": 0
+    }
+]

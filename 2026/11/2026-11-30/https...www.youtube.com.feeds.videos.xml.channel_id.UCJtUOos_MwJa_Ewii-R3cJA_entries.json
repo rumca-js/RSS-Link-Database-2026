@@ -1,0 +1,29 @@
+[
+    {
+        "age": null,
+        "album": "",
+        "author": "Leila Gharani",
+        "bookmarked": false,
+        "comments": [],
+        "date_created": "2026-11-30T11:31:47.530433+00:00",
+        "date_dead_since": null,
+        "date_published": "2026-11-30T10:37:04+00:00",
+        "description": "Black Friday ends December 1st midnight PT. The Modern Excel Analyst Kit has Python in Excel, Power BI, Automate Excel and Copilot at Work in one bundle on XelPlus.com\n\nF4 repeats your last action in Excel: column width, fill color, borders. On a laptop, try Fn + F4.\n\nWhy not Format Painter? It copies all the formatting. F4 only repeats the one thing you just did, so your bold cell stays bold and just gets the green \ud83d\ude09\n\nBonus: inside a formula, F4 does something different. It toggles the $ signs so you can switch between relative and absolute references. Same key, two jobs.\n\n\n#Excel",
+        "id": 6836995,
+        "language": "en",
+        "link": "https://www.youtube.com/shorts/UAdL0bwfhbA",
+        "manual_status_code": 0,
+        "page_rating": 27,
+        "page_rating_contents": 86,
+        "page_rating_visits": 0,
+        "page_rating_votes": 0,
+        "permanent": false,
+        "source__id": 957,
+        "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCJtUOos_MwJa_Ewii-R3cJA",
+        "status_code": 0,
+        "tags": [],
+        "thumbnail": "https://i2.ytimg.com/vi/UAdL0bwfhbA/hqdefault.jpg",
+        "title": "Repeat Any Excel Action With One Key",
+        "vote": 0
+    }
+]
