@@ -1,0 +1,29 @@
+[
+    {
+        "age": null,
+        "album": "",
+        "author": "IBM Technology",
+        "bookmarked": false,
+        "comments": [],
+        "date_created": "2026-12-01T14:36:05.965153+00:00",
+        "date_dead_since": null,
+        "date_published": "2026-12-01T12:00:16+00:00",
+        "description": "Learn more about Data Provenance here \u2192 https://ibm.biz/~Jlgfw7KU1\n\nYour AI cited a source, but was it real? Martin Keen explains how pretraining, fine-tuning, RAG, prompts, and tools supply data to AI models. Learn how visibility, lineage, residency, and evidence improve AI traceability and trust.\n\n 00:00 \u2013 Question Where AI Gets Its Answers\n 00:41 \u2013 Identify the 4 Sources of AI Data\n 01:09 \u2013 Trace Pretraining and Fine-Tuning Data\n 01:58 \u2013 Retrieve AI Context with RAG\n 02:42 \u2013 Add Prompts and Tool Data to AI Context\n 03:11 \u2013 Attribute AI Answers to the Context Window\n 03:50 \u2013 Understand the Limits of Training Data Attribution\n 05:16 \u2013 Build AI Trust with 5 Data Controls\n 05:31 \u2013 Add Visibility and Lineage to RAG Data\n 07:54 \u2013 Track Residency, Evidence & Trust\n\nAI news moves fast. Sign up for a monthly newsletter for AI updates from IBM \u2192 https://ibm.biz/~5buDAUwGL\n\nAI was used in the creation of the transcript and metadata for this video.\n\n#ai #datalineage #trustworthyai #generativea",
+        "id": 6837604,
+        "language": "en",
+        "link": "https://www.youtube.com/watch?v=j04HOCQgRrA",
+        "manual_status_code": 0,
+        "page_rating": 27,
+        "page_rating_contents": 86,
+        "page_rating_visits": 0,
+        "page_rating_votes": 0,
+        "permanent": false,
+        "source__id": 432,
+        "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCKWaEZ-_VweaEx1j62do_vQ",
+        "status_code": 0,
+        "tags": [],
+        "thumbnail": "https://i3.ytimg.com/vi/j04HOCQgRrA/hqdefault.jpg",
+        "title": "Can You Prove What Data Your AI Is Using?",
+        "vote": 0
+    }
+]

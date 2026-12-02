@@ -1,0 +1,29 @@
+[
+    {
+        "age": null,
+        "album": "",
+        "author": "Leila Gharani",
+        "bookmarked": false,
+        "comments": [],
+        "date_created": "2026-12-01T08:58:27.792209+00:00",
+        "date_dead_since": null,
+        "date_published": "2026-12-01T07:49:31+00:00",
+        "description": "In case you were curious what's possible with the new interactive canvas by Copilot, here's the first minute of my video on it.\n\nOh and by the way, our Black Friday sale is running right now. You'll find the link on my profile.\n\n\n\n#Excel",
+        "id": 6837482,
+        "language": "en",
+        "link": "https://www.youtube.com/shorts/p2feVVwdOxs",
+        "manual_status_code": 0,
+        "page_rating": 27,
+        "page_rating_contents": 86,
+        "page_rating_visits": 0,
+        "page_rating_votes": 0,
+        "permanent": false,
+        "source__id": 957,
+        "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCJtUOos_MwJa_Ewii-R3cJA",
+        "status_code": 0,
+        "tags": [],
+        "thumbnail": "https://i1.ytimg.com/vi/p2feVVwdOxs/hqdefault.jpg",
+        "title": "Copilot's New Interactive Canvas",
+        "vote": 0
+    }
+]

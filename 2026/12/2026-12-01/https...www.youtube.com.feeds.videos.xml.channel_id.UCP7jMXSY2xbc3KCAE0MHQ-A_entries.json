@@ -1,0 +1,29 @@
+[
+    {
+        "age": null,
+        "album": "",
+        "author": "Google DeepMind",
+        "bookmarked": false,
+        "comments": [],
+        "date_created": "2026-12-01T19:42:53.384336+00:00",
+        "date_dead_since": null,
+        "date_published": "2026-12-01T17:05:42+00:00",
+        "description": "Taking a new drug from conception to approval can take 10 to 15 years and cost more than a billion dollars. CellGemma is an open AI model that simulates how cells respond to drugs and other biological perturbations in silico, turning months of physical trial and error into hours on a single GPU. It works by representing a cell's RNA gene expression in text format and sorting genes by expression count, enabling it to learn cellular states and predict responses to interventions before entering the wet lab.\n\nIn a research collaboration with cellular immunologist Daniel Baker, PhD at the University of Pennsylvania, Google DeepMind researchers ran a large virtual screen using CellGemma to look for drugs and gene targets that could increase expression of GPNMB\u2014a protective protein against cellular stress\u2014on thyroid cancer cells, turning GPNMB-negative tumor cells positive so GPNMB CAR T cells could target them.\n\nCellGemma identified a candidate hit within a week\u2014screening that would otherwi",
+        "id": 6837773,
+        "language": "en",
+        "link": "https://www.youtube.com/watch?v=OMJP67YRNXc",
+        "manual_status_code": 0,
+        "page_rating": 27,
+        "page_rating_contents": 86,
+        "page_rating_visits": 0,
+        "page_rating_votes": 0,
+        "permanent": false,
+        "source__id": 934,
+        "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCP7jMXSY2xbc3KCAE0MHQ-A",
+        "status_code": 0,
+        "tags": [],
+        "thumbnail": "https://i4.ytimg.com/vi/OMJP67YRNXc/hqdefault.jpg",
+        "title": "CellGemma: Simulating how cells respond to drugs",
+        "vote": 0
+    }
+]
