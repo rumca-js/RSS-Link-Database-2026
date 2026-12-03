@@ -1,0 +1,29 @@
+[
+    {
+        "age": null,
+        "album": "",
+        "author": "Kevin Stratvert",
+        "bookmarked": false,
+        "comments": [],
+        "date_created": "2026-12-02T09:31:51.650007+00:00",
+        "date_dead_since": null,
+        "date_published": "2026-12-02T08:00:15+00:00",
+        "description": "This AI bookkeeping tutorial shows you how to categorize transactions, attach receipts, and reconcile your bank account in QuickBooks Online with Claude, while you approve every change.\n\ud83d\udcb5 Get 50% off QuickBooks Online for 3 months \u279c https://quickbooks.kevinstratvert.com/\n\nFirst, you'll see how QuickBooks Online's own AI suggests a payee and a category for each bank transaction, what its green, blue, and orange signals mean, and how bank rules let you post the sure things in one click.\n\nNext, you'll set up Claude Cowork in the Claude desktop app and connect it to your books with QuickBooks Labs, Intuit's own connector for Claude.\n\nThen, Claude reads how you've categorized in the past and writes it down as a bookkeeping rules file you can see and edit.\n\nAfter that, Claude categorizes the rest of the month on a review card, and nothing changes in QuickBooks until you approve it.\n\nAlong the way, you'll teach Claude the rows it left for you, so your AI bookkeeping needs less of your time e",
+        "id": 6837955,
+        "language": "en",
+        "link": "https://www.youtube.com/watch?v=hvjWxwj---E",
+        "manual_status_code": 0,
+        "page_rating": 27,
+        "page_rating_contents": 86,
+        "page_rating_visits": 0,
+        "page_rating_votes": 0,
+        "permanent": false,
+        "source__id": 958,
+        "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCfJT_eYDTmDE-ovKaxVE1ig",
+        "status_code": 0,
+        "tags": [],
+        "thumbnail": "https://i1.ytimg.com/vi/hvjWxwj---E/hqdefault.jpg",
+        "title": "AI Bookkeeping with QuickBooks Online (2026)",
+        "vote": 0
+    }
+]
