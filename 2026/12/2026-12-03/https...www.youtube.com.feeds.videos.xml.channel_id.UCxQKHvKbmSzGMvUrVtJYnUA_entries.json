@@ -1,0 +1,29 @@
+[
+    {
+        "age": null,
+        "album": "",
+        "author": "Learn Linux TV",
+        "bookmarked": false,
+        "comments": [],
+        "date_created": "2026-12-03T20:28:49.143198+00:00",
+        "date_dead_since": null,
+        "date_published": "2026-12-03T18:45:14+00:00",
+        "description": "\ud83c\udf93 Linux Foundation Cyber Week - save up to 65% on certifications and training, ends December 4: https://learnlinux.link/lf-bf\n\n\ud83d\udcc4 *Proxmox CLI Cheat Sheet - every command from this guide on one page* https://learnlinux.link/v-proxmox-zero-to-hero\n\nBrand new to Proxmox VE? This is the only video you need to get started. We'll go from an empty machine all the way to a working virtualization server: what hardware you actually need, whether a subscription is worth it, building the installation media, a full install walkthrough, getting your repositories and updates sorted, then deploying your first virtual machine (AlmaLinux 10) and your first LXC container. By the end you'll understand when to use a VM versus a container, and what every part of the Proxmox web console is for. No prior virtualization experience required.\n\n\ud83d\ude4c *If this video helped you out, buy Jay a coffee* \u2615 https://learnlinux.link/donate\n\n*\ud83d\udd17 Video-Specific Links*\n- Join my LIVE Nextcloud Training \u279c https://learnlinux.link/",
+        "id": 6838655,
+        "language": "en",
+        "link": "https://www.youtube.com/watch?v=2OVmtIkOQWY",
+        "manual_status_code": 0,
+        "page_rating": 27,
+        "page_rating_contents": 86,
+        "page_rating_visits": 0,
+        "page_rating_votes": 0,
+        "permanent": false,
+        "source__id": 997,
+        "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCxQKHvKbmSzGMvUrVtJYnUA",
+        "status_code": 0,
+        "tags": [],
+        "thumbnail": "https://i3.ytimg.com/vi/2OVmtIkOQWY/hqdefault.jpg",
+        "title": "Everything You Need to Use Proxmox in One Video",
+        "vote": 0
+    }
+]

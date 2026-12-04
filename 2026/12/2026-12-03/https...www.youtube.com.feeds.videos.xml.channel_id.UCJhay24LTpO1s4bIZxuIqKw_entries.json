@@ -1,0 +1,29 @@
+[
+    {
+        "age": null,
+        "album": "",
+        "author": "ACCU Conference",
+        "bookmarked": false,
+        "comments": [],
+        "date_created": "2026-12-03T17:17:39.447010+00:00",
+        "date_dead_since": null,
+        "date_published": "2026-12-03T15:11:15+00:00",
+        "description": "ACCU Membership: https://tinyurl.com/ydnfkcyn\n---\n\nRefactoring With C++20/23 Ranges - Cleaner Code, Clearer Algorithms - Aliaksandr Kharlamau - ACCU 2026\n---\n\nThis talk walks through several real examples of how ranges helped the team simplify nested loops, streamline data transformations, and improve readability without compromising performance. Attendees will gain a practical understanding of how adopting ranges can lead to cleaner, safer, and more maintainable modern C++ code. \n\nSlides: https://github.com/Digital-Medium/ACCU-On-Sea-Slides-2026\n---\n\nAliaksandr Kharlamau\n\nPrincipal Software engineer at Samsung Research Institute My main area of responsibility is graphic algorithms and computer vision. I'm passionate about exploring new possibilities in graphics, AI and specifically C++ development. I'm always eager to try and see benefits of using new tools and approaches. I love sharing experience and knowledge.\n\nVideo Sponsored By JetBrains, Bloomberg Engineering & HRT\n---\n\nThe ACC",
+        "id": 6838558,
+        "language": "en",
+        "link": "https://www.youtube.com/watch?v=X__T-kACOTE",
+        "manual_status_code": 0,
+        "page_rating": 27,
+        "page_rating_contents": 86,
+        "page_rating_visits": 0,
+        "page_rating_votes": 0,
+        "permanent": false,
+        "source__id": 421,
+        "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCJhay24LTpO1s4bIZxuIqKw",
+        "status_code": 0,
+        "tags": [],
+        "thumbnail": "https://i1.ytimg.com/vi/X__T-kACOTE/hqdefault.jpg",
+        "title": "Refactoring With C++20/23 Ranges - Cleaner Code, Clearer Algorithms - Aliaksandr Kharlamau",
+        "vote": 0
+    }
+]
