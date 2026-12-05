@@ -1,0 +1,29 @@
+[
+    {
+        "age": null,
+        "album": "",
+        "author": "John Hammond",
+        "bookmarked": false,
+        "comments": [],
+        "date_created": "2026-12-04T17:56:54.413497+00:00",
+        "date_dead_since": null,
+        "date_published": "2026-12-04T16:51:16+00:00",
+        "description": "What started as an experiment with Minecraft is turning into something a little more interesting: an interface for security research.\n\nThe mod can now manage a virtual machine, but the next challenge is making it possible to interact with the environment itself from inside the game.\n\nWatch the full video: https://youtu.be/zY0CAOjufAU?si=XSQGNw1M-7AsyFfF",
+        "id": 6839055,
+        "language": "en",
+        "link": "https://www.youtube.com/shorts/GX-jicl6zig",
+        "manual_status_code": 0,
+        "page_rating": 27,
+        "page_rating_contents": 86,
+        "page_rating_visits": 0,
+        "page_rating_votes": 0,
+        "permanent": false,
+        "source__id": 959,
+        "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCVeW9qkBjo3zosnqUbG7CFw",
+        "status_code": 0,
+        "tags": [],
+        "thumbnail": "https://i4.ytimg.com/vi/GX-jicl6zig/hqdefault.jpg",
+        "title": "Minecraft VM Interface",
+        "vote": 0
+    }
+]
