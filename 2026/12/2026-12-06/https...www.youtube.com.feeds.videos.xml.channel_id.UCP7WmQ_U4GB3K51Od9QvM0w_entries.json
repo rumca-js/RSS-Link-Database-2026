@@ -1,0 +1,29 @@
+[
+    {
+        "age": null,
+        "album": "",
+        "author": "David Bombal",
+        "bookmarked": false,
+        "comments": [],
+        "date_created": "2026-12-06T17:52:51.612923+00:00",
+        "date_dead_since": null,
+        "date_published": "2026-12-06T15:00:10+00:00",
+        "description": "Big thanks Docker for sponsoring this video.  Try for FREE Docker Sandboxes by using the following link:\u00a0https://utm.io/uuMl9\n\nCan Codex read a file outside your project folder? We give Codex CLI the same prompt on Windows 11 and inside Docker Sandboxes to see which session can open a file in Documents. \n\nFollow along with the setup on Windows 11 or Ubuntu. Then build a Node.js website and an Express API with Codex, publish port 8080 on Windows, and test the API in Postman. When we remove the port mapping, you\u2019ll see what happens to the browser connection while the app keeps running.\n\n// David's SOCIAL // \nDiscord: https://discord.com/invite/usKSyzb \nX: https://www.twitter.com/davidbombal \nInstagram: https://www.instagram.com/davidbombal \nLinkedIn: https://www.linkedin.com/in/davidbombal \nFacebook: https://www.facebook.com/davidbombal.co \nTikTok: http://tiktok.com/@davidbombal \nYouTube: https://www.youtube.com/@davidbombal\nSpotify:  https://open.spotify.com/show/3f6k6gERfuriI96efWWLQQ",
+        "id": 6839558,
+        "language": "en",
+        "link": "https://www.youtube.com/watch?v=-NpQm8EsyDE",
+        "manual_status_code": 0,
+        "page_rating": 27,
+        "page_rating_contents": 86,
+        "page_rating_visits": 0,
+        "page_rating_votes": 0,
+        "permanent": false,
+        "source__id": 984,
+        "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCP7WmQ_U4GB3K51Od9QvM0w",
+        "status_code": 0,
+        "tags": [],
+        "thumbnail": "https://i2.ytimg.com/vi/-NpQm8EsyDE/hqdefault.jpg",
+        "title": "How to Run Codex on Windows 11 With Docker Sandboxes",
+        "vote": 0
+    }
+]

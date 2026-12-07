@@ -1,0 +1,29 @@
+[
+    {
+        "age": null,
+        "album": "",
+        "author": "John Hammond",
+        "bookmarked": false,
+        "comments": [],
+        "date_created": "2026-12-06T18:14:35.466931+00:00",
+        "date_dead_since": null,
+        "date_published": "2026-12-06T17:40:42+00:00",
+        "description": "Cybersecurity is a huge field, and nobody has every corner of it figured out. Working through PLC Nightmare is a reminder that learning often means experimenting, troubleshooting, and getting comfortable with the parts you haven't mastered yet.\n\nThis training builds on the work of Dahvid Schloss: https://www.justhacking.com/hackalong/hal-hack-a-water-tower/\n\nWatch the full video: https://youtu.be/abDF1dmWFdE?si=ihfTGNymzMKVQidu",
+        "id": 6839563,
+        "language": "en",
+        "link": "https://www.youtube.com/shorts/pqTjVXF_1jc",
+        "manual_status_code": 0,
+        "page_rating": 27,
+        "page_rating_contents": 86,
+        "page_rating_visits": 0,
+        "page_rating_votes": 0,
+        "permanent": false,
+        "source__id": 959,
+        "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCVeW9qkBjo3zosnqUbG7CFw",
+        "status_code": 0,
+        "tags": [],
+        "thumbnail": "https://i1.ytimg.com/vi/pqTjVXF_1jc/hqdefault.jpg",
+        "title": "Cybersecurity Never Stops",
+        "vote": 0
+    }
+]

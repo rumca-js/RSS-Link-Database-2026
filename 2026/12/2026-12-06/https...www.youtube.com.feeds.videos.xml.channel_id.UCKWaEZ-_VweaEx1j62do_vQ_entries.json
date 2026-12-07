@@ -1,0 +1,29 @@
+[
+    {
+        "age": null,
+        "album": "",
+        "author": "IBM Technology",
+        "bookmarked": false,
+        "comments": [],
+        "date_created": "2026-12-06T12:31:38.796884+00:00",
+        "date_dead_since": null,
+        "date_published": "2026-12-06T12:00:05+00:00",
+        "description": "Learn more about AI Agents here \u2192 https://ibm.biz/~USAQPeWkM\n\nOne LLM shouldn't handle every AI agent request. Grace Ableidinger explains how semantic routing chooses models based on difficulty, reasoning, security, language, and cached context. Learn how smarter routing can reduce cost and latency without sacrificing capability.\n\n 00:00 \u2013 See Why One LLM Isn't Enough for AI Agents\n 00:43 \u2013 Understand What Semantic Routing Does\n 01:14 \u2013 Route Models, Reasoning, Security & Cached Answers\n 01:57 \u2013 Follow Semantic Routing Through an AI Coding Agent\n 03:06 \u2013 Send Simple Requests to Smaller Local Models\n 03:33 \u2013 Route Hard Problems to Reasoning Models\n 03:53 \u2013 Keep Sensitive Data on Safer AI Routes\n 04:42 \u2013 Stop Prompt Injection Before It Reaches the Model\n 05:05 \u2013 Route by Language & Reuse Semantic Cache\n 05:48 \u2013 Handle Misroutes with Guardrails and Fallbacks\n\nAI news moves fast. Sign up for a monthly newsletter for AI updates from IBM \u2192 https://ibm.biz/~yLDW0RPwp\n\nAI was used in the crea",
+        "id": 6839482,
+        "language": "en",
+        "link": "https://www.youtube.com/watch?v=TmtNq5pELvk",
+        "manual_status_code": 0,
+        "page_rating": 27,
+        "page_rating_contents": 86,
+        "page_rating_visits": 0,
+        "page_rating_votes": 0,
+        "permanent": false,
+        "source__id": 432,
+        "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCKWaEZ-_VweaEx1j62do_vQ",
+        "status_code": 0,
+        "tags": [],
+        "thumbnail": "https://i1.ytimg.com/vi/TmtNq5pELvk/hqdefault.jpg",
+        "title": "What Is Semantic Routing? Smarter Model Selection for AI Agents",
+        "vote": 0
+    }
+]
