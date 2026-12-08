@@ -1,0 +1,29 @@
+[
+    {
+        "age": null,
+        "album": "",
+        "author": "Kevin Stratvert",
+        "bookmarked": false,
+        "comments": [],
+        "date_created": "2026-12-07T10:16:49.165780+00:00",
+        "date_dead_since": null,
+        "date_published": "2026-12-07T08:00:13+00:00",
+        "description": "Learn how to use Claude Skills to save instructions and reuse them for everyday tasks. In this beginner tutorial, we\u2019ll try an existing skill, create and test a custom Customer Care skill, update its rules, and connect Gmail to draft replies on a schedule. Then we\u2019ll use those same rules to build a Zapier workflow that creates a draft reply when a new customer email arrives.\n\nHost: Kevin Stratvert\nSponsored by: Zapier\n\n\ud83d\udcda RESOURCES\n- Try next-gen Zaps: https://zc.s.gy/HlTPXm\n- Claude: https://claude.ai/\n- Download the Claude app: https://claude.com/download\n\n\u231a TIMESTAMPS\n0:00 - Introduction\n0:21 - Find and use Claude Skills\n1:38 - Create your own skill\n2:26 - Test your custom skill\n3:01 - Update a skill and compare results\n3:56 - Connect Gmail and schedule draft replies\n5:00 - Automate email drafts with Zapier (sponsored)\n6:19 - Create your first skill\n \n\ud83d\udcfa RELATED VIDEOS\n- Playlist with my Claude tutorials: https://www.youtube.com/playlist?list=PLlKpQrBME6xLjkQJWaRWv6gKuO3jiX2kJ\n\n\ud83d\udce9 NEW",
+        "id": 6839722,
+        "language": "en",
+        "link": "https://www.youtube.com/watch?v=mKqDoEfcEC4",
+        "manual_status_code": 0,
+        "page_rating": 27,
+        "page_rating_contents": 86,
+        "page_rating_visits": 0,
+        "page_rating_votes": 0,
+        "permanent": false,
+        "source__id": 958,
+        "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCfJT_eYDTmDE-ovKaxVE1ig",
+        "status_code": 0,
+        "tags": [],
+        "thumbnail": "https://i2.ytimg.com/vi/mKqDoEfcEC4/hqdefault.jpg",
+        "title": "How to Use Claude Skills",
+        "vote": 0
+    }
+]

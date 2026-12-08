@@ -1,0 +1,29 @@
+[
+    {
+        "age": null,
+        "album": "",
+        "author": "ACCU Conference",
+        "bookmarked": false,
+        "comments": [],
+        "date_created": "2026-12-07T15:11:05.159395+00:00",
+        "date_dead_since": null,
+        "date_published": "2026-12-07T13:12:18+00:00",
+        "description": "ACCU Membership: https://tinyurl.com/ydnfkcyn\n---\n\nI\u2019m Warning You!: The Journey to a Higher Warning Level in a Massive Code Base - Keith Stockdale - ACCU 2026\n---\n\nBuilding on the recent work of improving the quality of Sea of Thieves' codebase by upgrading from C++14 to C++20, this talk will focus on the work that has went into enabling warnings as errors on the game, and more.\n\nRare will discuss the motivations behind wanting to crank up the warning level, and to flick the \"warnings as errors\" switch after 10 years of development in their multi-million line Unreal Engine code base.\n\nWhat were the challenges? How much effort did it take? Was it worth it? Did we find any bugs? Did we stop at just \"/W4 /WX\"? What warnings did we find the most useful? What warnings were deemed unhelpful? All of these questions and probably more will be answered throughout this session.\n\nSlides: https://github.com/Digital-Medium/ACCU-On-Sea-Slides-2026\n---\n\nKeith Stockdale\n\nKeith is a Northern Irish sen",
+        "id": 6839827,
+        "language": "en",
+        "link": "https://www.youtube.com/watch?v=AJ4yQ2sN60k",
+        "manual_status_code": 0,
+        "page_rating": 27,
+        "page_rating_contents": 86,
+        "page_rating_visits": 0,
+        "page_rating_votes": 0,
+        "permanent": false,
+        "source__id": 421,
+        "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCJhay24LTpO1s4bIZxuIqKw",
+        "status_code": 0,
+        "tags": [],
+        "thumbnail": "https://i2.ytimg.com/vi/AJ4yQ2sN60k/hqdefault.jpg",
+        "title": "I\u2019m Warning You!: The Journey to a Higher Warning Level in a Massive Code Base \u2013 Keith Stockdale",
+        "vote": 0
+    }
+]

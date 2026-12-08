@@ -1,0 +1,29 @@
+[
+    {
+        "age": null,
+        "album": "",
+        "author": "Ming-Yu Liu",
+        "bookmarked": false,
+        "comments": [],
+        "date_created": "2026-12-08T01:36:23.065256+00:00",
+        "date_dead_since": null,
+        "date_published": "2026-12-07T22:09:17+00:00",
+        "description": "Researchers are best equipped to solve the problems that have long stumped their fields. At NeurIPS, one of the world\u2019s top machine learning conferences, NVIDIA is equipping researchers with open models they can own and adapt to tackle those challenges. The conference takes place through Saturday, Dec. 12, in Sydney, with satellite events in Atlanta [&#8230;]",
+        "id": 6840027,
+        "language": "en-US",
+        "link": "https://blogs.nvidia.com/blog/neurips-open-models-research",
+        "manual_status_code": 0,
+        "page_rating": 27,
+        "page_rating_contents": 86,
+        "page_rating_visits": 0,
+        "page_rating_votes": 0,
+        "permanent": false,
+        "source__id": 1019,
+        "source_url": "https://feeds.feedburner.com/nvidiablog",
+        "status_code": 0,
+        "tags": [],
+        "thumbnail": "https://blogs.nvidia.com/wp-content/uploads/2026/12/agentic-ai-social-neurips-corp-blog-1920x1080-6014689-1-842x450.jpg",
+        "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
+        "vote": 0
+    }
+]

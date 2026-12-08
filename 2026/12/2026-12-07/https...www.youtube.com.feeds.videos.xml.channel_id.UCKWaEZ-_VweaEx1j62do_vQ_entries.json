@@ -1,0 +1,29 @@
+[
+    {
+        "age": null,
+        "album": "",
+        "author": "IBM Technology",
+        "bookmarked": false,
+        "comments": [],
+        "date_created": "2026-12-07T12:39:27.751655+00:00",
+        "date_dead_since": null,
+        "date_published": "2026-12-07T12:00:14+00:00",
+        "description": "Learn more about DevSecOps here \u2192 https://ibm.biz/~t6n4TVHxn\n\nSecure code is only part of securing AI development. Jeff Crume explains how DevSecOps governs AI coding agents through scanning, testing, access controls, validation, and human approval. Learn why agentic security must extend beyond generated code.\n\n 00:00 \u2013 See How AI Agents Expand Software Security Risk\n 01:18 \u2013 Understand DevSecOps for AI Development\n 02:49 \u2013 Compare DevSecOps with Shift Left Security\n 04:12 \u2013 Control What AI Coding Agents Can Do\n 05:26 \u2013 Build a DevSecOps Pipeline for AI-Assisted Development\n 06:35 \u2013 Turn Security Findings into a Feedback Loop\n 07:03 \u2013 Go Beyond Vulnerability Scanning\n 07:56 \u2013 Keep Humans in Control of AI Development\n 08:49 \u2013 Secure the Expanded Agentic AI Attack Surface\n 09:37 \u2013 Govern AI-Driven Software Delivery End to End\n\nAI news moves fast. Sign up for a monthly newsletter for AI updates from IBM \u2192 https://ibm.biz/~Ehttvq0G5\n\nAI was used in the creation of the transcript and metad",
+        "id": 6839765,
+        "language": "en",
+        "link": "https://www.youtube.com/watch?v=ueLPr_YjAnY",
+        "manual_status_code": 0,
+        "page_rating": 27,
+        "page_rating_contents": 86,
+        "page_rating_visits": 0,
+        "page_rating_votes": 0,
+        "permanent": false,
+        "source__id": 432,
+        "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCKWaEZ-_VweaEx1j62do_vQ",
+        "status_code": 0,
+        "tags": [],
+        "thumbnail": "https://i2.ytimg.com/vi/ueLPr_YjAnY/hqdefault.jpg",
+        "title": "DevSecOps for AI Coding Agents: Why Scanning Isn\u2019t Enough",
+        "vote": 0
+    }
+]

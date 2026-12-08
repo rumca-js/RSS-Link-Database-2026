@@ -1,0 +1,29 @@
+[
+    {
+        "age": null,
+        "album": "",
+        "author": "C++ Weekly With Jason Turner",
+        "bookmarked": false,
+        "comments": [],
+        "date_created": "2026-12-07T18:38:55.128556+00:00",
+        "date_dead_since": null,
+        "date_published": "2026-12-07T16:29:49+00:00",
+        "description": "In this episode Mathieu and Jason are joined by J\u00f8rgen Kvalsvik to discuss test coverage, MC/DC, prime path coverage, and the meaninglessness of code coverage metrics.  \n\nGuest Bio:\n\nJ\u00f8rgen provides software and expert programming through his company patch. He has made several contributions to the GCC code coverage support, notably Modified Condition/Decision Coverage (MC/DC), prime path coverage, and high-resolution coverage suppression. Through his work he has maintained toolchain distributions, build systems, shim C stdlibs. Occasionally he writes about things and gives talks.\n\nLinks:\n\nhttps://patch.no/",
+        "id": 6839905,
+        "language": "en",
+        "link": "https://www.youtube.com/watch?v=cv2Bv0azgkQ",
+        "manual_status_code": 0,
+        "page_rating": 27,
+        "page_rating_contents": 86,
+        "page_rating_visits": 0,
+        "page_rating_votes": 0,
+        "permanent": false,
+        "source__id": 48,
+        "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCxHAlbZQNFU2LgEtiqd2Maw",
+        "status_code": 0,
+        "tags": [],
+        "thumbnail": "https://i4.ytimg.com/vi/cv2Bv0azgkQ/hqdefault.jpg",
+        "title": "Better Testing With MC/DC and Prime Paths with J\u00f8rgen Kvalsvik - CppCast 414 / C++ Weekly 562",
+        "vote": 0
+    }
+]

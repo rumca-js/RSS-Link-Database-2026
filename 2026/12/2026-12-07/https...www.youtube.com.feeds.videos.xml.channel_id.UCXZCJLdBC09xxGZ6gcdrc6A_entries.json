@@ -1,0 +1,29 @@
+[
+    {
+        "age": null,
+        "album": "",
+        "author": "OpenAI",
+        "bookmarked": false,
+        "comments": [],
+        "date_created": "2026-12-07T20:47:15.463712+00:00",
+        "date_dead_since": null,
+        "date_published": "2026-12-07T20:26:37+00:00",
+        "description": "FurtherAI uses GPT-6 and the OpenAI Agents SDK to build AI agents for insurance. They can take a customer\u2019s address-change call all the way through to an updated policy, working inside the software insurers already use.\n\nCo-founders Aman Gour and Sashank Gondala brought deep technical expertise to insurance. To learn where they could help, they drove around the Bay Area with a box of donuts. They found smart professionals spending their time on human copy-paste.\n\nIn this Startup Spotlight, hear what changed when their agents could complete longer workflows, and why insurance\u2019s \u201clast mile\u201d is everything.",
+        "id": 6839963,
+        "language": "en",
+        "link": "https://www.youtube.com/watch?v=rS0mS78XcGY",
+        "manual_status_code": 0,
+        "page_rating": 27,
+        "page_rating_contents": 86,
+        "page_rating_visits": 0,
+        "page_rating_votes": 0,
+        "permanent": false,
+        "source__id": 935,
+        "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A",
+        "status_code": 0,
+        "tags": [],
+        "thumbnail": "https://i3.ytimg.com/vi/rS0mS78XcGY/hqdefault.jpg",
+        "title": "How FurtherAI builds AI agents for insurance with GPT-6",
+        "vote": 0
+    }
+]
