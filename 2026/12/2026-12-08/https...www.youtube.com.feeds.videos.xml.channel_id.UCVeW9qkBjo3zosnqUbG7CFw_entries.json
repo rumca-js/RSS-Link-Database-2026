@@ -1,0 +1,29 @@
+[
+    {
+        "age": null,
+        "album": "",
+        "author": "John Hammond",
+        "bookmarked": false,
+        "comments": [],
+        "date_created": "2026-12-08T18:28:02.000758+00:00",
+        "date_dead_since": null,
+        "date_published": "2026-12-08T17:06:13+00:00",
+        "description": "An HMI can send commands to a PLC, but that doesn't mean every requested state change will be accepted by the control logic. Understanding how the controller evaluates and enforces process states is an important part of industrial control system security. \n\nWorking through Dahvid Schloss's water tower Hackalong: https://www.justhacking.com/hackalong/hal-hack-a-water-tower/ \n\nFull video: https://youtu.be/abDF1dmWFdE?si=ihfTGNymzMKVQidu",
+        "id": 6840353,
+        "language": "en",
+        "link": "https://www.youtube.com/shorts/tzsInx2b0wY",
+        "manual_status_code": 0,
+        "page_rating": 27,
+        "page_rating_contents": 86,
+        "page_rating_visits": 0,
+        "page_rating_votes": 0,
+        "permanent": false,
+        "source__id": 959,
+        "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCVeW9qkBjo3zosnqUbG7CFw",
+        "status_code": 0,
+        "tags": [],
+        "thumbnail": "https://i1.ytimg.com/vi/tzsInx2b0wY/hqdefault.jpg",
+        "title": "Industrial Control Logic",
+        "vote": 0
+    }
+]

@@ -1,0 +1,29 @@
+[
+    {
+        "age": null,
+        "album": "",
+        "author": "NVIDIA Writers",
+        "bookmarked": false,
+        "comments": [],
+        "date_created": "2026-12-08T20:22:25.080026+00:00",
+        "date_dead_since": null,
+        "date_published": "2026-12-08T16:12:03+00:00",
+        "description": "Perplexity is extending agents from the cloud to users\u2019 local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models.\u00a0 Inside NVIDIA, Perplexity\u2019s agent platform helps teams work faster and more accurately by connecting internal knowledge with outside research, from field operations and executive strategy to cookie compliance and operations automation. Following [&#8230;]",
+        "id": 6840389,
+        "language": "en-US",
+        "link": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity",
+        "manual_status_code": 0,
+        "page_rating": 27,
+        "page_rating_contents": 86,
+        "page_rating_visits": 0,
+        "page_rating_votes": 0,
+        "permanent": false,
+        "source__id": 1019,
+        "source_url": "https://feeds.feedburner.com/nvidiablog",
+        "status_code": 0,
+        "tags": [],
+        "thumbnail": "https://blogs.nvidia.com/wp-content/uploads/2026/12/logo-lockup-social-perplexity-press-1920x1080-6050229-r3-842x450.png",
+        "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+        "vote": 0
+    }
+]

@@ -1,0 +1,29 @@
+[
+    {
+        "age": null,
+        "album": "",
+        "author": "Google DeepMind",
+        "bookmarked": false,
+        "comments": [],
+        "date_created": "2026-12-08T17:58:41.376054+00:00",
+        "date_dead_since": null,
+        "date_published": "2026-12-08T16:56:53+00:00",
+        "description": "Nano Banana 3 moves beyond one-shot image generation to give you hands-on control over your visuals. Instead of starting over with every turn, the model understands the individual parts of your image, so you can isolate, move, or resize elements while keeping the rest of your picture consistent, using a simple tap, movement, scribble, or prompt.\n\nNano Banana 3 is rolling out globally across Google products including the Gemini app, the Gemini API, Gemini for business and more. Features, limits and availability vary by product, country, and plan (18+). \n\nLearn more: https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/\n\nStart building in Google AI Studio: https://aistudio.google.com/",
+        "id": 6840332,
+        "language": "en",
+        "link": "https://www.youtube.com/watch?v=Np09kWcQXzU",
+        "manual_status_code": 0,
+        "page_rating": 27,
+        "page_rating_contents": 86,
+        "page_rating_visits": 0,
+        "page_rating_votes": 0,
+        "permanent": false,
+        "source__id": 934,
+        "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCP7jMXSY2xbc3KCAE0MHQ-A",
+        "status_code": 0,
+        "tags": [],
+        "thumbnail": "https://i3.ytimg.com/vi/Np09kWcQXzU/hqdefault.jpg",
+        "title": "Nano Banana 3: Built for creative work",
+        "vote": 0
+    }
+]
