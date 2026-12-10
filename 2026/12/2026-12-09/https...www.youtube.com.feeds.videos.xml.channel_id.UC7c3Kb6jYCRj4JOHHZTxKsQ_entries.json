@@ -1,0 +1,29 @@
+[
+    {
+        "age": null,
+        "album": "",
+        "author": "GitHub",
+        "bookmarked": false,
+        "comments": [],
+        "date_created": "2026-12-09T15:41:20.369101+00:00",
+        "date_dead_since": null,
+        "date_published": "2026-12-09T15:00:33+00:00",
+        "description": "Live from GitHub Universe 2026, Andrea Griffiths sits down with Ahmad Awais, founder and CEO of Command Code. Ahmad walks through the accidental path that led him to build a model repair layer for open-weight models, explaining why real-time nudges beat expensive fine-tuning at trillion-token scale. He unpacks his \"Costco\" analogy for where Command Code sits relative to Claude (Amazon) and GPT (Walmart), shares why developers may soon work more like doctors writing prescriptions, and offers grounded advice on navigating fast-changing software careers.\n\nLinks mentioned in the episode: \nGitHub Universe 2026: https://githubuniverse.com/ \nAhmad Awais: https://x.com/MrAhmadAwais \nCommand Code: https://commandcode.ai \n\n\u2014 CHAPTERS \u2014  \n\n00:00 Welcome and introduction to Ahmad Awais\n01:25 Uncovering broken tool calls and DeepSeek\n07:51 The concept of the model repair layer\n09:35 Open models as crude oil and refining\n14:27 The Costco analogy and Command Code growth\n16:18 Overcoming distrust in ",
+        "id": 6840750,
+        "language": "en",
+        "link": "https://www.youtube.com/watch?v=9f_yhjTTfQg",
+        "manual_status_code": 0,
+        "page_rating": 27,
+        "page_rating_contents": 86,
+        "page_rating_visits": 0,
+        "page_rating_votes": 0,
+        "permanent": false,
+        "source__id": 1005,
+        "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC7c3Kb6jYCRj4JOHHZTxKsQ",
+        "status_code": 0,
+        "tags": [],
+        "thumbnail": "https://i2.ytimg.com/vi/9f_yhjTTfQg/hqdefault.jpg",
+        "title": "Humans are the moat: Ahmad Awais on the future of AI coding | S02E09 | The GitHub Podcast",
+        "vote": 0
+    }
+]

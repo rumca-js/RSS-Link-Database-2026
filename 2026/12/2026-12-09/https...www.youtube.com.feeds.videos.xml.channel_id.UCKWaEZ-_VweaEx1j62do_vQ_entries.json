@@ -1,0 +1,29 @@
+[
+    {
+        "age": null,
+        "album": "",
+        "author": "IBM Technology",
+        "bookmarked": false,
+        "comments": [],
+        "date_created": "2026-12-09T10:12:41.855883+00:00",
+        "date_dead_since": null,
+        "date_published": "2026-12-09T09:30:15+00:00",
+        "description": "Visit Security Intelligence podcast page to get more security content  \u2192 https://ibm.biz/~GXzfIqeHR\n\nIf your post-quantum migration plan targets 2030, it may be time to move the date up.\n\nThis week on Security Intelligence, Dave McGinnis and Jeff Crume join host Patrick Austin to break down three cybersecurity stories and what they mean for defenders. Then J.R. Rao sits down with Patrick for a one-on-one on post-quantum cryptography.\n\nFirst, CISA says it has responded to numerous incidents involving agentic offensive frameworks: AI-powered penetration testing platforms used against federal, state and local government agencies. The tactics are familiar, but the speed and volume are not. Can defenders keep pace?\n\nThen, the React2Keys campaign exploited the React2Shell vulnerability to breach about 400 organizations in roughly 10 days, according to researchers at CloudSEK. The attackers used AI to rank stolen keys by value, then ran up the bill on victims' own AI accounts. Rotating crede",
+        "id": 6840635,
+        "language": "en",
+        "link": "https://www.youtube.com/watch?v=_S9hfFa-REU",
+        "manual_status_code": 0,
+        "page_rating": 27,
+        "page_rating_contents": 86,
+        "page_rating_visits": 0,
+        "page_rating_votes": 0,
+        "permanent": false,
+        "source__id": 432,
+        "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCKWaEZ-_VweaEx1j62do_vQ",
+        "status_code": 0,
+        "tags": [],
+        "thumbnail": "https://i4.ytimg.com/vi/_S9hfFa-REU/hqdefault.jpg",
+        "title": "Quantum deadlines move up, and AI targets government agencies",
+        "vote": 0
+    }
+]
