@@ -1,0 +1,29 @@
+[
+    {
+        "age": null,
+        "album": "",
+        "author": "Two Minute Papers",
+        "bookmarked": false,
+        "comments": [],
+        "date_created": "2026-12-10T10:21:26.805372+00:00",
+        "date_dead_since": null,
+        "date_published": "2026-12-10T09:22:15+00:00",
+        "description": "\u2764\ufe0f Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\n\ud83d\udcdd The paper is available here:\nhttps://zhoujingyu.com/nedo/\nTry it out: https://zhoujingyu.com/nedo/?fullscreen\n\nWebGPU: https://x.com/scottstts/status/2130085353239261390\nhttps://github.com/scottstts/NeDO-Web-Sim\nhttps://x.com/serozdarturk/status/2129972630707225015\nhttps://three-drape.pages.dev/\n\nBlender Addon: \nhttps://github.com/Ni-zav/nedo-blender\nhttps://x.com/hyungjin_luke/status/2129949712304468219\n\nSources:\nhttps://x.com/serozdarturk/status/2129972630707225015\nhttps://x.com/hyungjin_luke/status/2129949712304468219\nhttps://x.com/mhamilton3141/status/2130087407538098490\nhttps://x.com/boona11/status/2130010432286912970\nhttps://x.com/scottstts/status/2130085353239261390\nhttps://x.com/0xnglif/status/2129962111535313288\nhttps://x.com/0fir0z/status/2129662764889276529\nhttps://x.com/boona11/status/2130108262414524654\n\n\ud83d\ude4f We would like to thank our generous Patreon supporters who make Two Minute Papers",
+        "id": 6841084,
+        "language": "en",
+        "link": "https://www.youtube.com/watch?v=BsfkD3cw1fU",
+        "manual_status_code": 0,
+        "page_rating": 27,
+        "page_rating_contents": 86,
+        "page_rating_visits": 0,
+        "page_rating_votes": 0,
+        "permanent": false,
+        "source__id": 945,
+        "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCbfYPyITQ-7l4upoX8nvctg",
+        "status_code": 0,
+        "tags": [],
+        "thumbnail": "https://i3.ytimg.com/vi/BsfkD3cw1fU/hqdefault.jpg",
+        "title": "NVIDIA's AI Just Made Game Physics Insanely Fast",
+        "vote": 0
+    }
+]

@@ -1,0 +1,29 @@
+[
+    {
+        "age": null,
+        "album": "",
+        "author": "Patrick Brosset",
+        "bookmarked": false,
+        "comments": [],
+        "date_created": "2026-12-10T20:15:48.351836+00:00",
+        "date_dead_since": null,
+        "date_published": "2026-12-10T17:31:13+00:00",
+        "description": "<p>The web is a great platform for building, discovering, and using applications. That's why we've been working with the Chromium open-source community to make web app installation simpler and more flexible.</p>\n<p>We're excited to announce a new feature, ava</p>\n<p>The post <a href=\"https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/\">Making the web a better place to discover and install apps</a> appeared first on <a href=\"https://blogs.windows.com\">Windows Blog</a>.</p>",
+        "id": 6841332,
+        "language": "en-US",
+        "link": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps",
+        "manual_status_code": 0,
+        "page_rating": 27,
+        "page_rating_contents": 86,
+        "page_rating_visits": 0,
+        "page_rating_votes": 0,
+        "permanent": false,
+        "source__id": 1016,
+        "source_url": "https://blogs.windows.com/feed",
+        "status_code": 0,
+        "tags": [],
+        "thumbnail": "https://winblogs.thesourcemediaassets.com/sites/33/2026/12/web-install-pwamp-install-dialog.png",
+        "title": "Making the web a better place to discover and install apps",
+        "vote": 0
+    }
+]

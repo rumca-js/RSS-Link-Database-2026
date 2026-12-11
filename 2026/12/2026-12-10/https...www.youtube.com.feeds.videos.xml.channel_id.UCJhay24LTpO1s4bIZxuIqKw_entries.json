@@ -1,0 +1,29 @@
+[
+    {
+        "age": null,
+        "album": "",
+        "author": "ACCU Conference",
+        "bookmarked": false,
+        "comments": [],
+        "date_created": "2026-12-10T15:35:38.500954+00:00",
+        "date_dead_since": null,
+        "date_published": "2026-12-10T14:19:28+00:00",
+        "description": "ACCU Membership: https://tinyurl.com/ydnfkcyn\n---\n\nOpening the Black Box - Legally Testing Private Members in C++ - Hubert Liberacki - ACCU 2026\n---\n\nEncapsulation is a cornerstone of C++, yet real-world development sometimes requires access to private members. Refactoring legacy code, testing third-party libraries, or debugging complex systems can all make such access necessary.\n\nThis talk looks at why common approaches to testing private members, such as macro tricks or layout-based hacks, are fragile and often rely on undefined behaviour. It then presents a standards-compliant technique that allows controlled access to private members without invoking undefined behaviour, and without breaking encapsulation, object layout, or portability.\n\nSlides: https://github.com/Digital-Medium/ACCU-On-Sea-Slides-2026\n---\n\nHubert Liberacki\n\nHubert Liberacki has over a decade of experience in C++, working on performance-critical and distributed systems in automotive, robotics, and large-scale soft",
+        "id": 6841214,
+        "language": "en",
+        "link": "https://www.youtube.com/watch?v=Rtmu--qW-Xo",
+        "manual_status_code": 0,
+        "page_rating": 27,
+        "page_rating_contents": 86,
+        "page_rating_visits": 0,
+        "page_rating_votes": 0,
+        "permanent": false,
+        "source__id": 421,
+        "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCJhay24LTpO1s4bIZxuIqKw",
+        "status_code": 0,
+        "tags": [],
+        "thumbnail": "https://i3.ytimg.com/vi/Rtmu--qW-Xo/hqdefault.jpg",
+        "title": "Opening the Black Box - Legally Testing Private Members in C++ - Hubert Liberacki - ACCU 2026",
+        "vote": 0
+    }
+]

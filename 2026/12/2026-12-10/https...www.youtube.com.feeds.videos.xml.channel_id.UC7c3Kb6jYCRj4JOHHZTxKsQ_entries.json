@@ -1,0 +1,29 @@
+[
+    {
+        "age": null,
+        "album": "",
+        "author": "GitHub",
+        "bookmarked": false,
+        "comments": [],
+        "date_created": "2026-12-10T15:55:11.631390+00:00",
+        "date_dead_since": null,
+        "date_published": "2026-12-10T15:00:35+00:00",
+        "description": "What does it actually cost to run AI coding agents at trillion-token scale? In this clip from The GitHub Podcast, Command Code founder and CEO Ahmad Awais breaks down the token economics behind processing 3 to 10 trillion tokens a day. Running a single trillion tokens on frontier models like Claude Opus 5 or GPT would cost $5 million, roughly eight hours of Command Code's daily workload, whereas open-weight models like DeepSeek V4.1 Flash handle it for under $50,000. Watch the full episode on GitHub to hear how Ahmad refines open models at scale.\n\n#CommandCode #OpenSource #AI\n\nStay up-to-date on all things GitHub by connecting with us:\n\nYouTube: https://gh.io/subgithub\nBlog: https://github.blog\nX: https://twitter.com/github\nLinkedIn: https://linkedin.com/company/github\nInsider newsletter: https://resources.github.com/newsletter/\nInstagram: https://www.instagram.com/github\nTikTok: https://www.tiktok.com/@github\n\nAbout GitHub\nIt\u2019s where over 180 million developers create, share, and shi",
+        "id": 6841220,
+        "language": "en",
+        "link": "https://www.youtube.com/shorts/MhUmAKLfpRg",
+        "manual_status_code": 0,
+        "page_rating": 27,
+        "page_rating_contents": 86,
+        "page_rating_visits": 0,
+        "page_rating_votes": 0,
+        "permanent": false,
+        "source__id": 1005,
+        "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC7c3Kb6jYCRj4JOHHZTxKsQ",
+        "status_code": 0,
+        "tags": [],
+        "thumbnail": "https://i2.ytimg.com/vi/MhUmAKLfpRg/hqdefault.jpg",
+        "title": "Running 10 trillion AI tokens a day at 100x lower cost: Ahmad Awais",
+        "vote": 0
+    }
+]
