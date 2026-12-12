@@ -1,0 +1,29 @@
+[
+    {
+        "age": null,
+        "album": "",
+        "author": "David Bombal",
+        "bookmarked": false,
+        "comments": [],
+        "date_created": "2026-12-11T15:55:40.583489+00:00",
+        "date_dead_since": null,
+        "date_published": "2026-12-11T15:00:27+00:00",
+        "description": "Big thank you to DeleteMe for sponsoring this video. Use my link https://joindeleteme.com/Bombal or use the QR code to get 20% off.\n\nWhat happens after an attacker gets your AWS credentials? Varonis built NotC2, a proof of concept that turns SQS, Lambda, Amazon Bedrock and SNS into an AI powered command and control channel.\n\nMark Vaitsman, who leads AI security research at Varonis Threat Labs, walks me through how it works. Requests go into an Amazon SQS queue. AWS Lambda picks them up and sends them to Amazon Bedrock, which works out the right AWS command. Lambda runs\nit, and Amazon SNS sends the results back out to the attacker's subscribed endpoint.\n\nThe scary part is how easy AI makes this. The attacker doesn't need to know AWS. Mark simply asks it to \"list all running VMs with their IPs\" and Bedrock knows that means EC2. We also look at reconnaissance examples across EC2, DynamoDB, databases and Lambda functions.\n\nBut there is an important limit. This is a post-compromise techniq",
+        "id": 6841721,
+        "language": "en",
+        "link": "https://www.youtube.com/watch?v=cY_L4BWX0P0",
+        "manual_status_code": 0,
+        "page_rating": 27,
+        "page_rating_contents": 86,
+        "page_rating_visits": 0,
+        "page_rating_votes": 0,
+        "permanent": false,
+        "source__id": 984,
+        "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCP7WmQ_U4GB3K51Od9QvM0w",
+        "status_code": 0,
+        "tags": [],
+        "thumbnail": "https://i4.ytimg.com/vi/cY_L4BWX0P0/hqdefault.jpg",
+        "title": "AI Turns Stolen AWS Access Into a C2 Channel. Here's How",
+        "vote": 0
+    }
+]

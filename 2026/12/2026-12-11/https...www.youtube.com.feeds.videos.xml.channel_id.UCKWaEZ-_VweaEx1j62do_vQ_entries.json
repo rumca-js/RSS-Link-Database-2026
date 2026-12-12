@@ -1,0 +1,29 @@
+[
+    {
+        "age": null,
+        "album": "",
+        "author": "IBM Technology",
+        "bookmarked": false,
+        "comments": [],
+        "date_created": "2026-12-11T10:35:14.325873+00:00",
+        "date_dead_since": null,
+        "date_published": "2026-12-11T09:30:11+00:00",
+        "description": "Visit Mixture of Experts podcast page to get more AI content  \u2192 https://ibm.biz/~8QgfmO94f\n\nWhat would it take to slow down AI development?\n\nThis week on Mixture of Experts, host David Zax is joined by Derek Robertson, Gabe Goodhart and Kaoutar El Maghraoui. First, recent advances in AI's mathematical capabilities renew calls to slow down AI development. The panel weighs what the industry stands to gain and lose from a pause. Next, NVIDIA, OpenAI, Microsoft and Notion push for greater interoperability between AI agents. Drawing on Gabe's work developing the Open Memory Protocol, panelists debate who should own AI memory and how users could carry their personal context from one agent to another. Finally, Google and Roblox introduce new ways to create video games with AI. When anyone can make a game with a prompt, is the fun in creating it or playing it? \n\nAll that and more on Mixture of Experts.\n\n0:00 \u2013 Intro\n01:06 \u2013 AI labs renew calls for a slowdown\n15:24 \u2013 The push for portable AI m",
+        "id": 6841609,
+        "language": "en",
+        "link": "https://www.youtube.com/watch?v=_Vqvqbg3s9o",
+        "manual_status_code": 0,
+        "page_rating": 27,
+        "page_rating_contents": 86,
+        "page_rating_visits": 0,
+        "page_rating_votes": 0,
+        "permanent": false,
+        "source__id": 432,
+        "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCKWaEZ-_VweaEx1j62do_vQ",
+        "status_code": 0,
+        "tags": [],
+        "thumbnail": "https://i4.ytimg.com/vi/_Vqvqbg3s9o/hqdefault.jpg",
+        "title": "The problem with pausing AI development. Plus, who owns your AI's memory?",
+        "vote": 0
+    }
+]
