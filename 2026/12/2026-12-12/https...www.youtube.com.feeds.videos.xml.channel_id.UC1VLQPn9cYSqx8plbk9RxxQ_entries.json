@@ -1,0 +1,29 @@
+[
+    {
+        "age": null,
+        "album": "",
+        "author": "The Action Lab",
+        "bookmarked": false,
+        "comments": [],
+        "date_created": "2026-12-12T18:32:08.166431+00:00",
+        "date_dead_since": null,
+        "date_published": "2026-12-12T16:02:38+00:00",
+        "description": "Thanks to Wispr Flow for sponsoring this video! Check them out at https://ref.wisprflow.ai/the-action-lab-yt and use code ACTIONLAB for a free month of Wispr Flow Pro!\n\nRuView by rUv (@ruvnet) \u2014 \nhttps://github.com/ruvnet/RuView\n(MIT License, \u00a9 2024 rUv)\n\nRavenScope by tmanish \nhttps://github.com/tmanish/raven-scope\n(MIT License, \u00a9 2026 RavenScope contributors)\n\nHardware: ESP32-S3 development board (N16R8) running RuView's CSI firmware.\n\nNote: For this video I used a modified version of RavenScope (added ESP32/CSI support, a live signal graph, and a full-screen display) and a lightly modified version of RuView's ESP32 firmware. All credit for the original projects goes to their creators. Check out their repos!\n\nFurther reading\n\"DensePose From WiFi\" \u2014 Geng, Huang & De la Torre, Carnegie Mellon University (2022): https://arxiv.org/abs/2301.00250\nIEEE 802.11bf \u2014 the upcoming Wi-Fi sensing standard: https://standards.ieee.org/beyond-standards/ieee-802-11bf-aims-to-enable-a-new-application",
+        "id": 6842062,
+        "language": "en",
+        "link": "https://www.youtube.com/watch?v=R8VM2NlWVZQ",
+        "manual_status_code": 0,
+        "page_rating": 27,
+        "page_rating_contents": 86,
+        "page_rating_visits": 0,
+        "page_rating_votes": 0,
+        "permanent": false,
+        "source__id": 978,
+        "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC1VLQPn9cYSqx8plbk9RxxQ",
+        "status_code": 0,
+        "tags": [],
+        "thumbnail": "https://i3.ytimg.com/vi/R8VM2NlWVZQ/hqdefault.jpg",
+        "title": "Seeing Through Walls Using Nothing but Wi-Fi",
+        "vote": 0
+    }
+]

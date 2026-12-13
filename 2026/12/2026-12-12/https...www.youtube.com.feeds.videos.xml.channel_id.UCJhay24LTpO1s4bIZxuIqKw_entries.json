@@ -1,0 +1,29 @@
+[
+    {
+        "age": null,
+        "album": "",
+        "author": "ACCU Conference",
+        "bookmarked": false,
+        "comments": [],
+        "date_created": "2026-12-12T15:53:07.664345+00:00",
+        "date_dead_since": null,
+        "date_published": "2026-12-12T13:00:38+00:00",
+        "description": "ACCU Membership: https://tinyurl.com/ydnfkcyn\n---\n\nStop Boiling Your Frogs - High Impact Fixes to Problems of Scale - Lara Bailey - ACCU 2026\n---\n\nWhen software engineers build and work on large systems, perfectly reasonable looking code can often exhibit unanticipated problems only when a system starts to be used at scale, perhaps even far beyond what it was originally designed for.\n\nThe good news is that the solution to these problems can often be surprisingly simple. This allows a huge benefit to be gained - perhaps even saving a project - due to a comparatively small engineering effort.\n\nAfter this talk, attendees will come away with ideas and techniques for finding the places where they can make changes with the biggest impact in the systems that they work on.\n\nWhether a system has a long history \u2013 perhaps operating in a very different environment from originally envisioned \u2013 or is relatively new and designed to solve a new problem in a new space, it will have intrinsic complexit",
+        "id": 6842027,
+        "language": "en",
+        "link": "https://www.youtube.com/watch?v=Oj6Q4UPBBiE",
+        "manual_status_code": 0,
+        "page_rating": 27,
+        "page_rating_contents": 86,
+        "page_rating_visits": 0,
+        "page_rating_votes": 0,
+        "permanent": false,
+        "source__id": 421,
+        "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCJhay24LTpO1s4bIZxuIqKw",
+        "status_code": 0,
+        "tags": [],
+        "thumbnail": "https://i4.ytimg.com/vi/Oj6Q4UPBBiE/hqdefault.jpg",
+        "title": "Stop Boiling Your Frogs - High Impact Fixes to Problems of Scale - Lara Bailey - ACCU 2026",
+        "vote": 0
+    }
+]

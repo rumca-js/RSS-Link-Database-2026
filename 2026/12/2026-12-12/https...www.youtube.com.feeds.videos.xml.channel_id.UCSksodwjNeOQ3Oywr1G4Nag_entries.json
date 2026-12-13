@@ -1,0 +1,29 @@
+[
+    {
+        "age": null,
+        "album": "",
+        "author": "Engineezy",
+        "bookmarked": false,
+        "comments": [],
+        "date_created": "2026-12-12T15:58:05.311677+00:00",
+        "date_dead_since": null,
+        "date_published": "2026-12-12T15:26:28+00:00",
+        "description": "I rebuilt the jumping mechanism for my real life Chrome Dino game\n\u2022\u2022\u2022\nThe original version was completely mechanical. Pressing the \u201ccontroller\u201d pulled a cable that launched the dino up, and a little release mechanism brought him back down even if you kept holding the button. I spent three weeks figuring out that anti-cheat system and was pretty proud of it, but a lot of the comments pointed out that he was jumping in an arc. And they were right. In the actual game, he jumps straight up and down.\n\u2022\u2022\u2022\nSo now the dino is attached to a slider driven by a stepper motor. That keeps his movement vertical and lets me tune the jump to feel more like the game. It also means I can replace the cable-operated controller with a spacebar, which feels a lot more familiar when you\u2019re trying to clear a cactus.\n\u2022\u2022\u2022\nNext up is detecting collisions so the machine knows when it\u2019s game over.\n\u2022\u2022\u2022\n#engineezy #engineering #mechanicalengineering #3dprinting #mechanisms",
+        "id": 6842030,
+        "language": "en",
+        "link": "https://www.youtube.com/shorts/hmSCg6wxxzc",
+        "manual_status_code": 0,
+        "page_rating": 27,
+        "page_rating_contents": 86,
+        "page_rating_visits": 0,
+        "page_rating_votes": 0,
+        "permanent": false,
+        "source__id": 858,
+        "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCSksodwjNeOQ3Oywr1G4Nag",
+        "status_code": 0,
+        "tags": [],
+        "thumbnail": "https://i1.ytimg.com/vi/hmSCg6wxxzc/hqdefault.jpg",
+        "title": "New Jumping Mechanism is ELITE",
+        "vote": 0
+    }
+]
