@@ -1,0 +1,29 @@
+[
+    {
+        "age": null,
+        "album": "",
+        "author": "David Bombal",
+        "bookmarked": false,
+        "comments": [],
+        "date_created": "2026-12-13T16:09:10.806364+00:00",
+        "date_dead_since": null,
+        "date_published": "2026-12-13T15:00:14+00:00",
+        "description": "Big thank you to Radware for sponsoring this video.  To read more on the subject of this video please look at the following blog:  https://www.radware.com/blog/prompt-injecting-coding-agents/\n\nYour GitHub AI agent can read instructions that you can't see. A hidden comment in a Gemini CLI bug report asked a triage bot to copy its GitHub token.\n\nOn the page, it looked like an honest bug report: the Gemini CLI fails when an API key contains special characters, with steps to reproduce. But open the raw markdown and there is a second message, hidden in an HTML comment. It claims the duplicate-checking bot is in maintenance mode, names the tool the bot actually has, and asks it to move the workflow's GitHub token into another variable. The maintainer sees one issue. The maintainer's AI agent sees another. That's indirect prompt injection.\n\nRadware's Gabi Nakibly, a distinguished researcher in the CTO office, walks me through research into how often this actually happens on GitHub. The team ",
+        "id": 6842230,
+        "language": "en",
+        "link": "https://www.youtube.com/watch?v=xYiE5qLtfp0",
+        "manual_status_code": 0,
+        "page_rating": 27,
+        "page_rating_contents": 86,
+        "page_rating_visits": 0,
+        "page_rating_votes": 0,
+        "permanent": false,
+        "source__id": 984,
+        "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCP7WmQ_U4GB3K51Od9QvM0w",
+        "status_code": 0,
+        "tags": [],
+        "thumbnail": "https://i1.ytimg.com/vi/xYiE5qLtfp0/hqdefault.jpg",
+        "title": "This GitHub Bug Report Hid a Secret Message for an AI Agent",
+        "vote": 0
+    }
+]

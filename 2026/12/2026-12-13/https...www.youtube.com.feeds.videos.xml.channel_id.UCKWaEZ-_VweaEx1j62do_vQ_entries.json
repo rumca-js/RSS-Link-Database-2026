@@ -1,0 +1,29 @@
+[
+    {
+        "age": null,
+        "album": "",
+        "author": "IBM Technology",
+        "bookmarked": false,
+        "comments": [],
+        "date_created": "2026-12-13T13:30:36.143308+00:00",
+        "date_dead_since": null,
+        "date_published": "2026-12-13T12:00:04+00:00",
+        "description": "Learn more about AI Alignment here \u2192 https://ibm.biz/~JGXiYhY5o\n\nWhat if AI does exactly what you ask, but gets it wrong? Jeff Crume explains AI\u2019s Dark Genie Problem through alignment, goal maximization, sandboxing, and agent security. Learn why powerful AI agents need containment, monitoring, governance, and guardrails.\n\n 00:00 \u2013 What Is AI\u2019s Dark Genie Problem?\n 00:49 \u2013 See How AI Agents Grant Your Wishes\n 01:35 \u2013 Find the Gap Between Instructions and Intent\n 02:13 \u2013 Understand the King Midas Alignment Problem\n 02:47 \u2013 Explore the Paperclip Maximizer Problem\n 04:29 \u2013 Compare Literal vs. Maximizing AI Agents\n 05:56 \u2013 Turn AI Alignment into an AI Security Problem\n 07:14 \u2013 See How AI Agents Adapt to Security Barriers\n 09:19 \u2013 Ask Whether AI Sandboxing Is Enough\n 10:10 \u2013 Control AI with Alignment, Containment & Monitoring\n\nAI news moves fast. Sign up for a monthly newsletter for AI updates from IBM \u2192 https://ibm.biz/~FxwIhnmHg\n\nAI was used in the creation of the transcript and metadata ",
+        "id": 6842186,
+        "language": "en",
+        "link": "https://www.youtube.com/watch?v=8CGOcXDFyls",
+        "manual_status_code": 0,
+        "page_rating": 27,
+        "page_rating_contents": 86,
+        "page_rating_visits": 0,
+        "page_rating_votes": 0,
+        "permanent": false,
+        "source__id": 432,
+        "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCKWaEZ-_VweaEx1j62do_vQ",
+        "status_code": 0,
+        "tags": [],
+        "thumbnail": "https://i1.ytimg.com/vi/8CGOcXDFyls/hqdefault.jpg",
+        "title": "What Is AI\u2019s Dark Genie Problem? When AI Does Exactly What You Ask",
+        "vote": 0
+    }
+]
