@@ -1,0 +1,29 @@
+[
+    {
+        "age": null,
+        "album": "",
+        "author": "ACCU Conference",
+        "bookmarked": false,
+        "comments": [],
+        "date_created": "2026-12-14T16:08:26.476297+00:00",
+        "date_dead_since": null,
+        "date_published": "2026-12-14T13:28:41+00:00",
+        "description": "ACCU Membership: https://tinyurl.com/ydnfkcyn\n---\n\nPortable Reflection in C++26 - Dan Katz - ACCU 2026\n---\n\nAt last! C++26 delivers a powerful reflection framework for inspecting the content and structure of programs. Alas, such powerful tools come replete with perils: The stateful nature of compilation, together with a diverse landscape of compilers, makes it all too easy to write non-portable metaprograms that might work with one compiler, but not another.\n\nThis talk will discuss how Reflection surfaces program properties that change over time: Class completeness, namespace members, parameter names, and more. We'll see examples that demonstrate how the observation of such properties can lead to non-portable code, especially when combined with templates. Finally, we'll learn general principles and best practices to help navigate these hazards, allowing us to write powerful, portable, and future-proof reflection-driven metaprograms. \n\nSlides: https://github.com/Digital-Medium/ACCU-On-",
+        "id": 6842513,
+        "language": "en",
+        "link": "https://www.youtube.com/watch?v=A-G-SqXXmMg",
+        "manual_status_code": 0,
+        "page_rating": 27,
+        "page_rating_contents": 86,
+        "page_rating_visits": 0,
+        "page_rating_votes": 0,
+        "permanent": false,
+        "source__id": 421,
+        "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCJhay24LTpO1s4bIZxuIqKw",
+        "status_code": 0,
+        "tags": [],
+        "thumbnail": "https://i2.ytimg.com/vi/A-G-SqXXmMg/hqdefault.jpg",
+        "title": "Portable Reflection in C++26 - Dan Katz - ACCU 2026",
+        "vote": 0
+    }
+]

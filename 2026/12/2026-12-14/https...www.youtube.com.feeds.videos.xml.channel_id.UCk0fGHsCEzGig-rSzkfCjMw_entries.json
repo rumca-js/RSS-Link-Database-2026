@@ -1,0 +1,29 @@
+[
+    {
+        "age": null,
+        "album": "",
+        "author": "The Engineering Mindset",
+        "bookmarked": false,
+        "comments": [],
+        "date_created": "2026-12-14T18:15:32.575064+00:00",
+        "date_dead_since": null,
+        "date_published": "2026-12-14T16:19:00+00:00",
+        "description": "How do inductors work? Design PCB's with Altium:  http://altium.com/yt/engineeringmindset\nWhat is inductance? And how can a simple coil of wire generate a voltage high enough to destroy electronic components?\n\nIn this video, we explain how inductors work, how they store energy in a magnetic field and why they resist changes in current. Using real electronic components, practical demonstrations and animations, we explore the physics behind inductors and how engineers use them in everyday electrical and electronic circuits.\n\nDiscover how inductors can increase voltage in a boost converter, smooth DC power supplies, filter unwanted frequencies, separate bass and treble in speakers and even make electric motors rotate.\nWe'll also explore what happens when an inductor is connected to AC and DC supplies, why current lags behind voltage, and how inductive reactance, self-inductance and reactive power work.\n\n\ud83c\udf81 Design, review, and manage PCBs in one connected environment with Altium Designer.\n",
+        "id": 6842552,
+        "language": "en",
+        "link": "https://www.youtube.com/watch?v=qEd3DTe7HOE",
+        "manual_status_code": 0,
+        "page_rating": 27,
+        "page_rating_contents": 86,
+        "page_rating_visits": 0,
+        "page_rating_votes": 0,
+        "permanent": false,
+        "source__id": 961,
+        "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCk0fGHsCEzGig-rSzkfCjMw",
+        "status_code": 0,
+        "tags": [],
+        "thumbnail": "https://i2.ytimg.com/vi/qEd3DTe7HOE/hqdefault.jpg",
+        "title": "Inductors Explained \u2013 What They Actually Do",
+        "vote": 0
+    }
+]

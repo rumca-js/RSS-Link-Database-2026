@@ -1,0 +1,29 @@
+[
+    {
+        "age": null,
+        "album": "",
+        "author": "Joey Conway",
+        "bookmarked": false,
+        "comments": [],
+        "date_created": "2026-12-14T18:21:32.788333+00:00",
+        "date_dead_since": null,
+        "date_published": "2026-12-14T17:00:57+00:00",
+        "description": "Editor\u2019s note: This post is part of the Nemotron Labs blog series, which explores how the latest open models, datasets and training techniques help businesses build specialized AI systems and applications on NVIDIA platforms. Each post highlights practical ways to use an open stack to deliver real value in production \u2014 from transparent research copilots [&#8230;]",
+        "id": 6842571,
+        "language": "en-US",
+        "link": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better",
+        "manual_status_code": 0,
+        "page_rating": 27,
+        "page_rating_contents": 86,
+        "page_rating_visits": 0,
+        "page_rating_votes": 0,
+        "permanent": false,
+        "source__id": 1019,
+        "source_url": "https://feeds.feedburner.com/nvidiablog",
+        "status_code": 0,
+        "tags": [],
+        "thumbnail": null,
+        "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
+        "vote": 0
+    }
+]

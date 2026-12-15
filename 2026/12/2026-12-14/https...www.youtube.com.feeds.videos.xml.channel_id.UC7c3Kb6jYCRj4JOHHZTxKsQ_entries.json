@@ -1,0 +1,29 @@
+[
+    {
+        "age": null,
+        "album": "",
+        "author": "GitHub",
+        "bookmarked": false,
+        "comments": [],
+        "date_created": "2026-12-14T16:24:03.864670+00:00",
+        "date_dead_since": null,
+        "date_published": "2026-12-14T13:55:57+00:00",
+        "description": "Take a quick walkthrough of the GitHub Copilot app, covering essential settings and newer capabilities like Copilot Fusion, canvases, automations, and projects. Learn how to configure default model routing, app-level and global instructions, agent permissions, and synced MCP connectors that work across VS Code and the cloud. See how local and cloud sessions connect directly to worktrees, built-in files and terminal canvases, and Copilot Dreaming automations that keep instructions and memories current. Wrap up with task-based projects that let Copilot coordinate maintenance and multi-repo features for you. \n\n\u2014 CHAPTERS \u2014  \n\n00:00 Introduction to GitHub Copilot app \n00:11 Configuring core settings and models \n01:07 Managing agent permissions and MCP servers \n02:06 Running sessions and work trees \n02:37 Using canvases and automations \n03:33 Working with projects and repositories \n04:32 Managing libraries and higher-level operations\n\n#GitHubCopilot #GitHubCopilotApp #GitHub\n\nStay up-to-da",
+        "id": 6842524,
+        "language": "en",
+        "link": "https://www.youtube.com/watch?v=qeB_0U4tqrg",
+        "manual_status_code": 0,
+        "page_rating": 27,
+        "page_rating_contents": 86,
+        "page_rating_visits": 0,
+        "page_rating_votes": 0,
+        "permanent": false,
+        "source__id": 1005,
+        "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC7c3Kb6jYCRj4JOHHZTxKsQ",
+        "status_code": 0,
+        "tags": [],
+        "thumbnail": "https://i2.ytimg.com/vi/qeB_0U4tqrg/hqdefault.jpg",
+        "title": "GitHub Copilot app walkthrough: Copilot Fusion, canvases, and projects",
+        "vote": 0
+    }
+]

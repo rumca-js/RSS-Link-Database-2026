@@ -1,0 +1,29 @@
+[
+    {
+        "age": null,
+        "album": "",
+        "author": "The Infographics Show",
+        "bookmarked": false,
+        "comments": [],
+        "date_created": "2026-12-14T21:34:37.384566+00:00",
+        "date_dead_since": null,
+        "date_published": "2026-12-14T21:11:13+00:00",
+        "description": "Apple and Meta are betting on a future where AI runs on your own computer instead of massive cloud data centers. By combining Meta\u2019s open-weight Muse Spark Open AI model with Apple\u2019s powerful M5 Ultra hardware, the two former rivals are challenging the cloud-based AI subscription model.\n\nLocal AI offers greater privacy, more control over personal data, and less dependence on recurring subscription fees. The catch? Running powerful AI models locally still requires expensive hardware. But as technology becomes more affordable, companies like OpenAI, Google, and Microsoft could face growing competition from AI that users run themselves.\n\nCould local AI fundamentally change the economics of artificial intelligence and disrupt the billion-dollar cloud industry?\n\n00:22 - How Apple and Meta Went From Bitter Rivals to AI Partners\n02:21 - How Local AI Works and Why It Challenges Cloud-Based Models\n03:11 - Muse Spark Open and Apple\u2019s Desktop AI Supercomputer\n04:26 - The Hidden Hardware Costs of",
+        "id": 6842665,
+        "language": "en",
+        "link": "https://www.youtube.com/watch?v=xgDT1QoEKOU",
+        "manual_status_code": 0,
+        "page_rating": 27,
+        "page_rating_contents": 86,
+        "page_rating_visits": 0,
+        "page_rating_votes": 0,
+        "permanent": false,
+        "source__id": 999,
+        "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCfdNM3NAhaBOXCafH7krzrA",
+        "status_code": 0,
+        "tags": [],
+        "thumbnail": "https://i1.ytimg.com/vi/xgDT1QoEKOU/hqdefault.jpg",
+        "title": "Apple and Meta are Betting Against the AI Cloud...",
+        "vote": 0
+    }
+]

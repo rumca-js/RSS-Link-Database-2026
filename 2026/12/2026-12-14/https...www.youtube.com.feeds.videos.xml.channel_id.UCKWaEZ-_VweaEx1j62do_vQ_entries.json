@@ -1,0 +1,29 @@
+[
+    {
+        "age": null,
+        "album": "",
+        "author": "IBM Technology",
+        "bookmarked": false,
+        "comments": [],
+        "date_created": "2026-12-14T13:37:37.078033+00:00",
+        "date_dead_since": null,
+        "date_published": "2026-12-14T12:00:00+00:00",
+        "description": "Learn more about AI Agent Frameworks here \u2192 https://ibm.biz/~Xw201uJfA\n\nBig coding tasks can overwhelm even capable AI agents. Sam Anthony compares BMAD and GSD across planning, specs, subagents, and context engineering. Learn which agentic coding approach fits complex planning, focused execution, or neither.\n\n 00:00 \u2013 See Why Large Agentic Coding Tasks Break Down\n 00:29 \u2013 Compare BMAD vs. GSD for AI Coding\n 01:15 \u2013 Understand the BMAD Method\n 02:19 \u2013 Use Spec-Driven Development to Ground AI Agents\n 03:37 \u2013 Understand How GSD Tackles Context Rot\n 05:01 \u2013 Give Coding Agents Focused Context\n 05:29 \u2013 Delegate Work to Fresh Subagents\n 06:12 \u2013 Compare BMAD and GSD Side by Side\n 07:18 \u2013 Choose BMAD, GSD or Neither\n 08:01 \u2013 Balance Structure, Context & Agentic Coding Overhead\n\nAI news moves fast. Sign up for a monthly newsletter for AI updates from IBM \u2192 https://ibm.biz/~0xzoq2p98\n\nAI was used in the creation of the transcript and metadata for this video.\n\n#gsd #agenticcoding #aicodingagents",
+        "id": 6842460,
+        "language": "en",
+        "link": "https://www.youtube.com/watch?v=-Mip_TAht3M",
+        "manual_status_code": 0,
+        "page_rating": 27,
+        "page_rating_contents": 86,
+        "page_rating_visits": 0,
+        "page_rating_votes": 0,
+        "permanent": false,
+        "source__id": 432,
+        "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCKWaEZ-_VweaEx1j62do_vQ",
+        "status_code": 0,
+        "tags": [],
+        "thumbnail": "https://i2.ytimg.com/vi/-Mip_TAht3M/hqdefault.jpg",
+        "title": "BMAD vs. GSD: Which Is Better for Agentic Coding?",
+        "vote": 0
+    }
+]

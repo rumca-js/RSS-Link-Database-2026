@@ -1,0 +1,29 @@
+[
+    {
+        "age": null,
+        "album": "",
+        "author": "John Hammond",
+        "bookmarked": false,
+        "comments": [],
+        "date_created": "2026-12-14T19:30:19.856849+00:00",
+        "date_dead_since": null,
+        "date_published": "2026-12-14T18:55:25+00:00",
+        "description": "There's more than one way to bring the tools you need with you.\n\nA look at an interesting approach to packaging and concealing a malware payload.\n\nFull video: https://youtu.be/uOl963VB3oA?si=1lzA5JOYEj_vmTLH",
+        "id": 6842608,
+        "language": "en",
+        "link": "https://www.youtube.com/shorts/AFCkfNi4eHQ",
+        "manual_status_code": 0,
+        "page_rating": 27,
+        "page_rating_contents": 86,
+        "page_rating_visits": 0,
+        "page_rating_votes": 0,
+        "permanent": false,
+        "source__id": 959,
+        "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCVeW9qkBjo3zosnqUbG7CFw",
+        "status_code": 0,
+        "tags": [],
+        "thumbnail": "https://i2.ytimg.com/vi/AFCkfNi4eHQ/hqdefault.jpg",
+        "title": "Malware Packaging Explained",
+        "vote": 0
+    }
+]

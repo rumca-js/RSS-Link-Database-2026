@@ -1,0 +1,29 @@
+[
+    {
+        "age": null,
+        "album": "",
+        "author": "Andr\u00e9 Staltz",
+        "bookmarked": false,
+        "comments": [],
+        "date_created": "2026-12-14T12:41:10.961680+00:00",
+        "date_dead_since": null,
+        "date_published": "2026-12-14T12:41:01.775292+00:00",
+        "description": "<p>By now, December 2026, it is clear that agentic coding is the default tool for basic software engineering. It is a productivity boost on individual tasks, but so far we have still preserved all the processes surrounding those tasks, such as version control, pull requests, continuous integration, etc. Many of the assumptions that kept those processes alive may no longer apply.</p>\n<p>I think <strong>agents should have direct and real-time control of software source code in production</strong>. It is the logical conclusion for the waves of AI disruption in the software engineering industry. This blog post presents a radical (and unproven!) experiment in fast-forwarding to software engineering in the year 2028.</p>\n<p>Let's start with the assumptions. <em>Why</em> are we reviewing PRs? <em>Why</em> are we testing so thoroughly? What problems are we trying to prevent, and what are we reassuring ourselves of? Are there other ways, AI-first ways, of preventing those problems?</p>\n<p>Let'",
+        "id": 6842424,
+        "language": "en-US",
+        "link": "https://staltz.com/aloha-stack.html",
+        "manual_status_code": 0,
+        "page_rating": 30,
+        "page_rating_contents": 95,
+        "page_rating_visits": 0,
+        "page_rating_votes": 0,
+        "permanent": false,
+        "source__id": 19,
+        "source_url": "https://staltz.com/feed.xml",
+        "status_code": 0,
+        "tags": [],
+        "thumbnail": "https://staltz.com/img/aloha-1.png",
+        "title": "The ALOHA stack",
+        "vote": 0
+    }
+]
