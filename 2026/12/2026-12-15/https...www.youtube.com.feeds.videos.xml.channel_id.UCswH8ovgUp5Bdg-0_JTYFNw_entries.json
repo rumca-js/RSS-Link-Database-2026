@@ -1,0 +1,29 @@
+[
+    {
+        "age": null,
+        "album": "",
+        "author": "Russell Brand",
+        "bookmarked": false,
+        "comments": [],
+        "date_created": "2026-12-15T22:17:24.179989+00:00",
+        "date_dead_since": null,
+        "date_published": "2026-12-15T20:54:41+00:00",
+        "description": null,
+        "id": 6843152,
+        "language": "en-US",
+        "link": "https://www.youtube.com/shorts/PurENwJWFLE",
+        "manual_status_code": 0,
+        "page_rating": 26,
+        "page_rating_contents": 82,
+        "page_rating_visits": 0,
+        "page_rating_votes": 0,
+        "permanent": false,
+        "source__id": 286,
+        "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCswH8ovgUp5Bdg-0_JTYFNw",
+        "status_code": 0,
+        "tags": [],
+        "thumbnail": "https://i1.ytimg.com/vi/PurENwJWFLE/hqdefault.jpg",
+        "title": "Another misconception\u2026",
+        "vote": 0
+    }
+]

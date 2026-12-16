@@ -1,0 +1,29 @@
+[
+    {
+        "age": null,
+        "album": "",
+        "author": "Two Minute Papers",
+        "bookmarked": false,
+        "comments": [],
+        "date_created": "2026-12-15T13:39:28.945257+00:00",
+        "date_dead_since": null,
+        "date_published": "2026-12-15T12:39:27+00:00",
+        "description": "\u2764\ufe0f Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\nGPT 6.3 Astra System Card:\nhttps://deploymentsafety.openai.com/gpt-6-3-astra\nhttps://deploymentsafety.openai.com/gpt-6-3-astra/gpt-6-3-astra.pdf\n\nSources:\nhttps://x.com/Dimillian/status/2131676819099361417\nhttps://x.com/korodesign/status/2131615964735348974\nhttps://x.com/TokenGremlin/status/2132062028676112460\nhttps://x.com/TokenGremlin/status/2131553197080576035\nhttps://x.com/mindblown_ai/status/2131832153688113499\nhttps://x.com/norio/status/2131707015533871262\nhttps://x.com/emollick/status/2131471744556802165\nhttps://x.com/cfenghub/status/2131912233974223012\nhttps://x.com/earthtojake/status/2131870709098107222\nhttps://x.com/0x45o/status/2131834643787948391\n\n\ud83d\ude4f We would like to thank our generous Patreon supporters who make Two Minute Papers possible:\nAdam Bridges, B Shang, Carlos Galarza, Christian Ahlin, Eric Tyson, Juan Benet, Lukas Biewald, Michael Tedder, Owen Skarpness, Ryan Stankye, Shawn Becke",
+        "id": 6842901,
+        "language": "en",
+        "link": "https://www.youtube.com/watch?v=OvlxQGTuwow",
+        "manual_status_code": 0,
+        "page_rating": 27,
+        "page_rating_contents": 86,
+        "page_rating_visits": 0,
+        "page_rating_votes": 0,
+        "permanent": false,
+        "source__id": 945,
+        "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCbfYPyITQ-7l4upoX8nvctg",
+        "status_code": 0,
+        "tags": [],
+        "thumbnail": "https://i4.ytimg.com/vi/OvlxQGTuwow/hqdefault.jpg",
+        "title": "OpenAI\u2019s GPT 6.3 Astra Is Getting Harder To Control",
+        "vote": 0
+    }
+]

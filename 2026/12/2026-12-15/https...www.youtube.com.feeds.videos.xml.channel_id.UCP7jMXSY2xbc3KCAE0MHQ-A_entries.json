@@ -1,0 +1,29 @@
+[
+    {
+        "age": null,
+        "album": "",
+        "author": "Google DeepMind",
+        "bookmarked": false,
+        "comments": [],
+        "date_created": "2026-12-15T18:56:56.379469+00:00",
+        "date_dead_since": null,
+        "date_published": "2026-12-15T17:57:04+00:00",
+        "description": "We invited electronic duo Mathame (Matteo and Amedeo), local session musicians, a creative technologist, and a research engineer to Milan for a creative session using Lyria 4. With no rigid goal other than seeing what they could build together, they started from rough fragments\u2014a hummed phone melody and a lyric or two\u2014moving back and forth between live instruments, vocals, and the model. Along the way, they worked with stems, reshaped melodies on the fly, swapped genres, and pushed the track in new directions as the day unfolded.\n\nLyria 4 is built to give musicians deeper studio control while staying approachable for anyone exploring an idea. It is developed responsibly to support human creativity, with copyright and recitation safeguards, SynthID watermarking for transparency, and ongoing collaboration with the music community.\n\nLearn more on: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4 \n\nTry it for yourself at https://flowmusic.google/ or start ",
+        "id": 6843056,
+        "language": "en",
+        "link": "https://www.youtube.com/watch?v=7xRooahzm-8",
+        "manual_status_code": 0,
+        "page_rating": 27,
+        "page_rating_contents": 86,
+        "page_rating_visits": 0,
+        "page_rating_votes": 0,
+        "permanent": false,
+        "source__id": 934,
+        "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCP7jMXSY2xbc3KCAE0MHQ-A",
+        "status_code": 0,
+        "tags": [],
+        "thumbnail": "https://i4.ytimg.com/vi/7xRooahzm-8/hqdefault.jpg",
+        "title": "Making a track with Mathame and Lyria 4",
+        "vote": 0
+    }
+]

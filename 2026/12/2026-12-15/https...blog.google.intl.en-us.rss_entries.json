@@ -1,0 +1,29 @@
+[
+    {
+        "age": null,
+        "album": "",
+        "author": "Thomas Iljic",
+        "bookmarked": false,
+        "comments": [],
+        "date_created": "2026-12-15T18:36:34.706334+00:00",
+        "date_dead_since": null,
+        "date_published": "2026-12-15T18:00:00+00:00",
+        "description": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GoogleFlowAgent_BlogHero_FINAL_.max-600x600.format-webp.webp\">Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
+        "id": 6843037,
+        "language": "en",
+        "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview",
+        "manual_status_code": 0,
+        "page_rating": 29,
+        "page_rating_contents": 91,
+        "page_rating_visits": 0,
+        "page_rating_votes": 0,
+        "permanent": false,
+        "source__id": 1014,
+        "source_url": "https://blog.google/intl/en-us/rss",
+        "status_code": 0,
+        "tags": [],
+        "thumbnail": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GoogleFlowAgent_BlogHero_FINAL_.max-600x600.format-webp.webp",
+        "title": "A more helpful creative agent in Google Flow",
+        "vote": 0
+    }
+]

@@ -1,0 +1,29 @@
+[
+    {
+        "age": null,
+        "album": "",
+        "author": "Kevin Stratvert",
+        "bookmarked": false,
+        "comments": [],
+        "date_created": "2026-12-15T08:52:13.345553+00:00",
+        "date_dead_since": null,
+        "date_published": "2026-12-15T08:00:33+00:00",
+        "description": "Learn how to use Claude AI to turn a text prompt or a photo into a Minecraft Bedrock build. We'll create the White House, recreate my childhood home from a photo, download .mcpack behavior packs, and load the builds into Minecraft with a Structure Block. Follow along with the prompts and downloadable builds below.\n\nHost: Kevin Stratvert\n\n\ud83d\udcda RESOURCES\n- Build instructions: https://1drv.ms/t/c/b09f9559f6a16b6c/IQASclg6tOVCSZnDiSnSZw-SAQUQlRrHDZ4jss1NkH-p5zI?e=rVMlGd\n- Pack with all my builds: https://1drv.ms/u/c/b09f9559f6a16b6c/IQCQooxxfqEhRJCpykr_xi22AbecNkPD-Xzw-x48yWc9P-k?e=j3fewi\n- White House pack: https://1drv.ms/u/c/b09f9559f6a16b6c/IQDGuWCierUGT4YllABfAdv8AcveFKwjU4-qCOq_WRZpFGg?e=g576hd\n- Childhood home pack: https://1drv.ms/u/c/b09f9559f6a16b6c/IQC_Kglw_9KRRZGsXjwPymcjAc6PbVDxdPvzjCq4h7iuqXo?e=CFDntz\n\nStructure Block command:\n/give @s structure_block\n\nPROMPT 1: WHITE HOUSE\nBuild a detailed replica of the White House for Minecraft Bedrock. Include the iconic white exterior, tal",
+        "id": 6842810,
+        "language": "en",
+        "link": "https://www.youtube.com/watch?v=3XYXhCtIHtU",
+        "manual_status_code": 0,
+        "page_rating": 27,
+        "page_rating_contents": 86,
+        "page_rating_visits": 0,
+        "page_rating_votes": 0,
+        "permanent": false,
+        "source__id": 958,
+        "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCfJT_eYDTmDE-ovKaxVE1ig",
+        "status_code": 0,
+        "tags": [],
+        "thumbnail": "https://i4.ytimg.com/vi/3XYXhCtIHtU/hqdefault.jpg",
+        "title": "How to Build Anything in Minecraft with Claude AI",
+        "vote": 0
+    }
+]
