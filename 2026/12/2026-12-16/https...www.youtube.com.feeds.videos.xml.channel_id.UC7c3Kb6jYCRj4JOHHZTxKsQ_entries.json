@@ -1,0 +1,29 @@
+[
+    {
+        "age": null,
+        "album": "",
+        "author": "GitHub",
+        "bookmarked": false,
+        "comments": [],
+        "date_created": "2026-12-16T16:38:04.365932+00:00",
+        "date_dead_since": null,
+        "date_published": "2026-12-16T15:00:04+00:00",
+        "description": "Tired of manually switching between AI models or forgetting you left an expensive frontier model selected for everyday tasks? In this walkthrough, Andrea Griffiths sits down with Copilot Fusion research lead Aashna Garg to unpack how multi-model orchestration works under the hood. Learn how cascade and critique workflows mimic a real engineering team, see the independent Artificial Analysis Coding Agent Index benchmarks, and watch a live Black Friday outage dashboard demo comparing Claude Opus 5.5, Gemini 4 Neon, and Copilot Fusion. Try Copilot Fusion today in VS Code, the GitHub Copilot app, Copilot CLI, or JetBrains IDEs with 30% off model costs through December 31, 2026: https://gh.io/TryFusion\n\n\u2014 CHAPTERS \u2014  \n\n00:00 Introduction to Copilot Fusion\n00:55 The origin story of Copilot Fusion\n02:55 Cascade and critique workflows\n03:38 Black Friday outage dashboard demo\n04:53 Artificial Analysis benchmarks\n06:35 Comparing model results and costs\n09:02 Enterprise admin controls and budget",
+        "id": 6843439,
+        "language": "en",
+        "link": "https://www.youtube.com/watch?v=e3_-m9HbDVA",
+        "manual_status_code": 0,
+        "page_rating": 27,
+        "page_rating_contents": 86,
+        "page_rating_visits": 0,
+        "page_rating_votes": 0,
+        "permanent": false,
+        "source__id": 1005,
+        "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC7c3Kb6jYCRj4JOHHZTxKsQ",
+        "status_code": 0,
+        "tags": [],
+        "thumbnail": "https://i2.ytimg.com/vi/e3_-m9HbDVA/hqdefault.jpg",
+        "title": "Stop picking AI models manually: how GitHub Copilot Fusion works",
+        "vote": 0
+    }
+]
