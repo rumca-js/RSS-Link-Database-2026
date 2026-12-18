@@ -1,0 +1,29 @@
+[
+    {
+        "age": null,
+        "album": "",
+        "author": "GitHub",
+        "bookmarked": false,
+        "comments": [],
+        "date_created": "2026-12-17T16:43:54.731066+00:00",
+        "date_dead_since": null,
+        "date_published": "2026-12-17T15:00:02+00:00",
+        "description": "Love the control of local development, but want the freedom to run sessions anywhere? James Montemagno walks through GitHub Copilot cloud sandboxes, now equipped with a full terminal, automatic and manual port forwarding, and a dedicated desktop and browser for computer use. Watch as GitHub Copilot prototypes a new profile comparison feature, runs end-to-end tests with screenshots, and lets you click \"Take control\" at any moment to interact with the live desktop. Pick up the exact same cloud session seamlessly in another Copilot surface.\n\n\u2014 CHAPTERS \u2014  \n\n00:00 Introduction to GitHub Copilot cloud\n00:13 Exploring cloud sandboxes and port forwarding\n00:42 Prototyping a new profile comparison\n01:23 Accessing sessions on mobile and web\n02:00 Manual port forwarding and live demos\n02:37 Integrating Copilot cloud with VS code\n03:07 The best of both worlds\n\n#GitHubCopilot #GitHubCopilotCloud #Sandbox \n\nStay up-to-date on all things GitHub by connecting with us:\n\nYouTube: https://gh.io/subgith",
+        "id": 6843888,
+        "language": "en",
+        "link": "https://www.youtube.com/watch?v=4CIaCuhVhyc",
+        "manual_status_code": 0,
+        "page_rating": 27,
+        "page_rating_contents": 86,
+        "page_rating_visits": 0,
+        "page_rating_votes": 0,
+        "permanent": false,
+        "source__id": 1005,
+        "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC7c3Kb6jYCRj4JOHHZTxKsQ",
+        "status_code": 0,
+        "tags": [],
+        "thumbnail": "https://i1.ytimg.com/vi/4CIaCuhVhyc/hqdefault.jpg",
+        "title": "GitHub Copilot in the cloud: sandboxes, computer use, session continuity",
+        "vote": 0
+    }
+]

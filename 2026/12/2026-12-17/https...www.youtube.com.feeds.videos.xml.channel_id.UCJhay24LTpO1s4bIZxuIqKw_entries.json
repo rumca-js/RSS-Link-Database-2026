@@ -1,0 +1,29 @@
+[
+    {
+        "age": null,
+        "album": "",
+        "author": "ACCU Conference",
+        "bookmarked": false,
+        "comments": [],
+        "date_created": "2026-12-17T13:48:36.969202+00:00",
+        "date_dead_since": null,
+        "date_published": "2026-12-17T13:00:28+00:00",
+        "description": "ACCU Membership: https://tinyurl.com/ydnfkcyn\n---\n\nGitHub Agentic Workflows - Bernhard Merkle - ACCU 2026\n---\n\nSoftware development is shifting toward a model where natural language becomes the primary interface for automation. This session offers a deep dive into GitHub Next\u2019s Agentic Workflows, a research project that enables developers to describe software tasks in everyday language and let intelligent agents execute them autonomously. These workflows are context-aware, capable of decision-making, and able to take meaningful actions across repositories\u2014far beyond traditional CI/CD or scripting.\n\nWe explore how Agentic Workflows ground themselves in repository context, plan actions, iterate through decision loops, and perform tasks such as refactoring, dependency updates, documentation improvements, and code generation. Participants will learn how Agentic Engineering enables more autonomous developer workflows and prepares the path toward emerging A2A (Agent-to-Agent) architectures.",
+        "id": 6843823,
+        "language": "en",
+        "link": "https://www.youtube.com/watch?v=57TinIoLZf8",
+        "manual_status_code": 0,
+        "page_rating": 27,
+        "page_rating_contents": 86,
+        "page_rating_visits": 0,
+        "page_rating_votes": 0,
+        "permanent": false,
+        "source__id": 421,
+        "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCJhay24LTpO1s4bIZxuIqKw",
+        "status_code": 0,
+        "tags": [],
+        "thumbnail": "https://i2.ytimg.com/vi/57TinIoLZf8/hqdefault.jpg",
+        "title": "GitHub Agentic Workflows - Bernhard Merkle - ACCU 2026",
+        "vote": 0
+    }
+]
