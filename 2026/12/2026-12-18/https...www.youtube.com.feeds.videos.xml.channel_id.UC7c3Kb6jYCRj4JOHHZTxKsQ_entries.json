@@ -1,0 +1,29 @@
+[
+    {
+        "age": null,
+        "album": "",
+        "author": "GitHub",
+        "bookmarked": false,
+        "comments": [],
+        "date_created": "2026-12-18T16:49:12.433202+00:00",
+        "date_dead_since": null,
+        "date_published": "2026-12-18T15:00:32+00:00",
+        "description": "Tired of repeating your coding preferences and repository conventions every time you start a new session? Andrea Griffiths sits down with Meera Haridasa, Senior Product Manager for Memory and Dreaming at GitHub, to unpack how Copilot Memory (now generally available and free) and Copilot Dreaming (in public preview) work together. See a live demo of repo customization, Dreaming catching a mismatched API in a custom instructions file and opening a pull request to fix it. Learn how curated context keeps coding agents on track and shares individual knowledge across your entire engineering team.\n\n\u2014 CHAPTERS \u2014  \n\n00:00 Introduction to GitHub Copilot features\n00:29 Understanding GitHub Copilot Memory\n01:12 What Copilot Memory can remember\n02:33 Introduction to Copilot Dreaming\n04:17 Live demo of Copilot Dreaming\n06:41 Sharing knowledge across engineering teams\n08:56 Future roadmap for Memory and Dreaming\n10:27 How to enable Copilot features\n\n#GitHub #GitHubCopilot #CopilotDreaming \n\nStay up-",
+        "id": 6844326,
+        "language": "en",
+        "link": "https://www.youtube.com/watch?v=rPeyJ_l7L3k",
+        "manual_status_code": 0,
+        "page_rating": 27,
+        "page_rating_contents": 86,
+        "page_rating_visits": 0,
+        "page_rating_votes": 0,
+        "permanent": false,
+        "source__id": 1005,
+        "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC7c3Kb6jYCRj4JOHHZTxKsQ",
+        "status_code": 0,
+        "tags": [],
+        "thumbnail": "https://i3.ytimg.com/vi/rPeyJ_l7L3k/hqdefault.jpg",
+        "title": "Inside GitHub Copilot Memory and Dreaming: how Copilot curates context",
+        "vote": 0
+    }
+]
