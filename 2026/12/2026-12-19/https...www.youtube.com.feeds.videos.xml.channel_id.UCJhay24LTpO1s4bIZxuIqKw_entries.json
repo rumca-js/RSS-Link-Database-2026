@@ -1,0 +1,29 @@
+[
+    {
+        "age": null,
+        "album": "",
+        "author": "ACCU Conference",
+        "bookmarked": false,
+        "comments": [],
+        "date_created": "2026-12-19T14:02:55.875480+00:00",
+        "date_dead_since": null,
+        "date_published": "2026-12-19T13:00:35+00:00",
+        "description": "ACCU Membership: https://tinyurl.com/ydnfkcyn\n---\n\nImproving Application Design With std::variant and Templates - Robert Schimkowitsch - ACCU 2026\n---\n\nA std::variant can store a value of one type at a time, out of a user-defined set of types. Those types can be completely unrelated to one another, but we can design them to have similarities. Templates allow us to process unrelated types, if there is a common way to interact with them. Bring those two observations together, and wonderful things become possible.\n\nIn this talk, we explore combining template techniques with std::variant. The result? Extensible code with less boilerplate.\n\nWe cover the basics of the subject area, then introduce an example inspired by my own work experience. As we dive into some key code snippets essential to the overall design, we identify problems, then figure out how to solve them. On this journey, we learn about breaking dependencies, ergonomic use of distinct data types and replacing duplicate code wi",
+        "id": 6844581,
+        "language": "en",
+        "link": "https://www.youtube.com/watch?v=7R54gE-7PDc",
+        "manual_status_code": 0,
+        "page_rating": 27,
+        "page_rating_contents": 86,
+        "page_rating_visits": 0,
+        "page_rating_votes": 0,
+        "permanent": false,
+        "source__id": 421,
+        "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCJhay24LTpO1s4bIZxuIqKw",
+        "status_code": 0,
+        "tags": [],
+        "thumbnail": "https://i4.ytimg.com/vi/7R54gE-7PDc/hqdefault.jpg",
+        "title": "Improving Application Design With std::variant and Templates - Robert Schimkowitsch - ACCU 2026",
+        "vote": 0
+    }
+]

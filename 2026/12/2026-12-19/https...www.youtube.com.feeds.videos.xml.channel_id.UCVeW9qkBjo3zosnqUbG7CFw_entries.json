@@ -1,0 +1,29 @@
+[
+    {
+        "age": null,
+        "album": "",
+        "author": "John Hammond",
+        "bookmarked": false,
+        "comments": [],
+        "date_created": "2026-12-19T20:06:16.678799+00:00",
+        "date_dead_since": null,
+        "date_published": "2026-12-19T17:46:21+00:00",
+        "description": "ClickFix leaves a trail if you know where to look. The Run dialog history in the registry, explorer.exe spawning PowerShell, and DNS lookups that skip your normal resolver all add up to a sequence worth hunting for.\n\nFull video: https://youtu.be/uOl963VB3oA?si=1lzA5JOYEj_vmTLH",
+        "id": 6844643,
+        "language": "en",
+        "link": "https://www.youtube.com/shorts/cK5fpqPtX6E",
+        "manual_status_code": 0,
+        "page_rating": 27,
+        "page_rating_contents": 86,
+        "page_rating_visits": 0,
+        "page_rating_votes": 0,
+        "permanent": false,
+        "source__id": 959,
+        "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCVeW9qkBjo3zosnqUbG7CFw",
+        "status_code": 0,
+        "tags": [],
+        "thumbnail": "https://i4.ytimg.com/vi/cK5fpqPtX6E/hqdefault.jpg",
+        "title": "Catching ClickFix Chains",
+        "vote": 0
+    }
+]

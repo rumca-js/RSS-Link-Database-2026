@@ -1,0 +1,29 @@
+[
+    {
+        "age": null,
+        "album": "",
+        "author": "GitHub",
+        "bookmarked": false,
+        "comments": [],
+        "date_created": "2026-12-19T16:55:22.367844+00:00",
+        "date_dead_since": null,
+        "date_published": "2026-12-19T15:00:22+00:00",
+        "description": "Vulnerability prioritization is hard. Severity tells you how serious a flaw is, the Exploit Prediction Scoring System (EPSS) indicates how likely it is to be exploited, and runtime context shows what's actually running. Function-level reachability in GitHub Code Security adds application-specific context by showing whether your code can call the vulnerable function. In this GitHub Universe 2026 session, Ankit Kumar Honey and Carlin Cherry demonstrate reachability analysis directly in Dependabot, including the call-path evidence behind each result. You'll leave with a practical framework for triaging supply chain alerts and focusing remediation efforts where they matter most. \n\nSpeakers:\nAnkit Kumar Honey, Senior Engineering Manager, GitHub\nCarlin Cherry, Senior Product Manager, GitHub\n\nWatch more videos from GitHub Universe 2026: https://www.youtube.com/watch?v=AArI948SDz8&list=PLENrlACZ7mnU\n\n\u2014 CHAPTERS \u2014  \n\n00:00 Introduction to vulnerability prioritization \n01:17 The rising volume o",
+        "id": 6844619,
+        "language": "en",
+        "link": "https://www.youtube.com/watch?v=rzOSzHwMImg",
+        "manual_status_code": 0,
+        "page_rating": 27,
+        "page_rating_contents": 86,
+        "page_rating_visits": 0,
+        "page_rating_votes": 0,
+        "permanent": false,
+        "source__id": 1005,
+        "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC7c3Kb6jYCRj4JOHHZTxKsQ",
+        "status_code": 0,
+        "tags": [],
+        "thumbnail": "https://i3.ytimg.com/vi/rzOSzHwMImg/hqdefault.jpg",
+        "title": "How to think about reachability and use it to prioritize vulnerabilities",
+        "vote": 0
+    }
+]

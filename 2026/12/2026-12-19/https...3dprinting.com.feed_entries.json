@@ -1,0 +1,29 @@
+[
+    {
+        "age": null,
+        "album": "",
+        "author": "3DPrinting.com",
+        "bookmarked": false,
+        "comments": [],
+        "date_created": "2026-12-19T16:26:54.996004+00:00",
+        "date_dead_since": null,
+        "date_published": "2026-12-19T13:57:53+00:00",
+        "description": "Carnegie Mellon researchers trained an AI model on single images of natural microstructures such as bone, then 3D printed examples of its designs.",
+        "id": 6844604,
+        "language": "en-US",
+        "link": "https://3dprinting.com/news/carnegie-mellon-ai-designs-bone-like-metamaterials-and-3d-prints-examples",
+        "manual_status_code": 0,
+        "page_rating": 30,
+        "page_rating_contents": 95,
+        "page_rating_visits": 0,
+        "page_rating_votes": 0,
+        "permanent": false,
+        "source__id": 4,
+        "source_url": "https://3dprinting.com/feed",
+        "status_code": 0,
+        "tags": [],
+        "thumbnail": null,
+        "title": "Carnegie Mellon AI Designs Bone-Like Metamaterials and 3D Prints Examples",
+        "vote": 0
+    }
+]
