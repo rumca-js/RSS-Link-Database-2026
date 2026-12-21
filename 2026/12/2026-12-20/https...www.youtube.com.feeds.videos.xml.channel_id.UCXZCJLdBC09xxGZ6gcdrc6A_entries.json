@@ -1,0 +1,29 @@
+[
+    {
+        "age": null,
+        "album": "",
+        "author": "OpenAI",
+        "bookmarked": false,
+        "comments": [],
+        "date_created": "2026-12-20T22:23:20.734164+00:00",
+        "date_dead_since": null,
+        "date_published": "2026-12-20T19:55:19+00:00",
+        "description": "Skydive lets you and ChatGPT work together on your computer in real time. ChatGPT can get started while you\u2019re still talking, and you can change direction at any point.\n\nWatch Cova and Jason use Skydive to caption sign language, play games, and edit the video you\u2019re watching.\n\n00:00 Choosing the opening take\n00:40 How Skydive works\n01:10 Captioning sign language\n01:45 Playing games\n01:56 Editing this video\n02:37 The 10-minute challenge",
+        "id": 6844806,
+        "language": "en",
+        "link": "https://www.youtube.com/watch?v=OA4coY6IbQ4",
+        "manual_status_code": 0,
+        "page_rating": 27,
+        "page_rating_contents": 86,
+        "page_rating_visits": 0,
+        "page_rating_votes": 0,
+        "permanent": false,
+        "source__id": 935,
+        "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A",
+        "status_code": 0,
+        "tags": [],
+        "thumbnail": "https://i4.ytimg.com/vi/OA4coY6IbQ4/hqdefault.jpg",
+        "title": "Introducing Skydive",
+        "vote": 0
+    }
+]

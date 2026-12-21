@@ -1,0 +1,29 @@
+[
+    {
+        "age": null,
+        "album": "",
+        "author": "IBM Technology",
+        "bookmarked": false,
+        "comments": [],
+        "date_created": "2026-12-20T14:15:49.680646+00:00",
+        "date_dead_since": null,
+        "date_published": "2026-12-20T12:00:27+00:00",
+        "description": "Learn more about Open-Source AI here \u2192 https://ibm.biz/~vbgD2mGDk\n\nNot every open AI model is truly open source. Jeff Crume explains the differences between open-weight AI, open-source models, and open APIs, including model weights, training-data transparency, and licensing. Learn why access, deployment control, and security assurance aren't the same thing.\n\n00:00 \u2013 What Does Open Mean for AI Models?\n00:59 \u2013 Understand AI Model Weights\n02:33 \u2013 See What Open-Weight Models Allow\n03:30 \u2013 Understand the Limits of Open Weights\n04:08 \u2013 Define Open-Source AI\n05:15 \u2013 Compare Open-Weight vs. Open-Source AI\n06:12 \u2013 Understand Open APIs and Black-Box Models\n06:49 \u2013 Compare AI Openness with the Cake Analogy\n09:03 \u2013 Evaluate Open AI Models for Security\n10:56 \u2013 Choose the Right Open AI Model for Your Workload\n\nAI news moves fast. Sign up for a monthly newsletter for AI updates from IBM \u2192 https://ibm.biz/~PgWulWblb\n\nAI was used in the creation of the transcript and metadata for this video.\n\n#opensou",
+        "id": 6844732,
+        "language": "en",
+        "link": "https://www.youtube.com/watch?v=tIbaq35JIe8",
+        "manual_status_code": 0,
+        "page_rating": 27,
+        "page_rating_contents": 86,
+        "page_rating_visits": 0,
+        "page_rating_votes": 0,
+        "permanent": false,
+        "source__id": 432,
+        "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCKWaEZ-_VweaEx1j62do_vQ",
+        "status_code": 0,
+        "tags": [],
+        "thumbnail": "https://i1.ytimg.com/vi/tIbaq35JIe8/hqdefault.jpg",
+        "title": "Open-Weight vs. Open-Source AI: What's the Difference?",
+        "vote": 0
+    }
+]

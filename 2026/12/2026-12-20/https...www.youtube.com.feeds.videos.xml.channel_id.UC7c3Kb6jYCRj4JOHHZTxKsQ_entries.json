@@ -1,0 +1,29 @@
+[
+    {
+        "age": null,
+        "album": "",
+        "author": "GitHub",
+        "bookmarked": false,
+        "comments": [],
+        "date_created": "2026-12-20T16:58:58.189183+00:00",
+        "date_dead_since": null,
+        "date_published": "2026-12-20T15:00:10+00:00",
+        "description": "Application security often gets underprioritized in large enterprises, letting legacy vulnerabilities pile up under delivery pressure and a rising tide of AI-driven threats. In this GitHub Universe 2026 session, Benedict Mak and Monika Tamber from Manulife share how the organization strengthened its AppSec culture through clear communication, real-time security reporting, and GitHub Code Security and Secret Protection controls. By embedding immediate security feedback directly into developer workflows, Manulife's teams remediated risk at speed and safely resolved over 90% of their vulnerabilities. You'll also see how GitHub Actions and Copilot enable an auditable DevSecOps CI/CD pipeline that catches security and operational risks before production.\n\nSpeakers:\nBenedict Mak, Director, Security Engineering, Manulife\nMonika Tamber, AVP, Application Security & Operational Governance, Manulife\n\nWatch more videos from GitHub Universe 2026: https://www.youtube.com/watch?v=MZfqId_rrB0&list=PL",
+        "id": 6844758,
+        "language": "en",
+        "link": "https://www.youtube.com/watch?v=kTzVSauYdV8",
+        "manual_status_code": 0,
+        "page_rating": 27,
+        "page_rating_contents": 86,
+        "page_rating_visits": 0,
+        "page_rating_votes": 0,
+        "permanent": false,
+        "source__id": 1005,
+        "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC7c3Kb6jYCRj4JOHHZTxKsQ",
+        "status_code": 0,
+        "tags": [],
+        "thumbnail": "https://i4.ytimg.com/vi/kTzVSauYdV8/hqdefault.jpg",
+        "title": "People, process, and GitHub: Eliminating 90% of enterprise AppSec risk",
+        "vote": 0
+    }
+]

@@ -1,0 +1,29 @@
+[
+    {
+        "age": null,
+        "album": "",
+        "author": null,
+        "bookmarked": false,
+        "comments": [],
+        "date_created": "2026-12-20T16:06:39.265432+00:00",
+        "date_dead_since": null,
+        "date_published": "2026-12-20T15:53:54+00:00",
+        "description": "[allAfrica] Addis Ababa -- Across Africa, families make plans, rearrange their working days and draw on the support of others to ensure that their children are vaccinated. They do their part. But what happens when the systems meant to support them fall short?",
+        "id": 6844741,
+        "language": "en",
+        "link": "https://allafrica.com/stories/202612200055.html",
+        "manual_status_code": 0,
+        "page_rating": 29,
+        "page_rating_contents": 90,
+        "page_rating_visits": 0,
+        "page_rating_votes": 0,
+        "permanent": false,
+        "source__id": 15,
+        "source_url": "https://allafrica.com/tools/headlines/rdf/africa/headlines.rdf",
+        "status_code": 0,
+        "tags": [],
+        "thumbnail": null,
+        "title": "Africa: Fixing The Missing Continental Layer for Immunization",
+        "vote": 0
+    }
+]

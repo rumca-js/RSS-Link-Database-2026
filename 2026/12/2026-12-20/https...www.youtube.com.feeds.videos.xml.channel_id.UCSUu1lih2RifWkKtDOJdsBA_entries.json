@@ -1,0 +1,29 @@
+[
+    {
+        "age": null,
+        "album": "",
+        "author": "NASASpaceflight",
+        "bookmarked": false,
+        "comments": [],
+        "date_created": "2026-12-20T22:39:09.342446+00:00",
+        "date_dead_since": null,
+        "date_published": "2026-12-20T22:06:19+00:00",
+        "description": "Launch Window: December 21st from 15:00 to 16:15 CST (21:00-22:15 UTC)\nTarget T0: December 21st at 15:01:00 CST (21:01:00 UTC)\n\nMission: Starship launch of 24 Starlink v3 satellites into low-Earth orbit\nLaunch location: Pad 2, Starbase, Earth.\nTarget orbit: Low-Earth Orbit (LEO); 264x277km 30.5\u00ba orbit\nBooster: B23-1\nShip: S43-1\nBooster recovery: Pad 2, Starbase\nShip recovery: Pad 2, Starbase\nRocket trajectory: Southeast passing between Cuba and the Yucatan Peninsula\nPayload mass: Between 41 and 48 metric tons, depending on the exact mass of Starlink v3 satellites. \nStats: \n  - SpaceX's 750th launch overall.\n  - SpaceX's 141st launch this year.\n  - SpaceX's 9th launch of this month. \n  - Earth's 301st orbital launch of the year. \n  - Starship's 16th launch and 3rd orbital flight. \n  - Starship's 5th launch from Pad 2 at Starbase. \n  - SpaceX's 430th launch dedicated to Starlink and the 3rd Group 31 mission. \n\nStarship News Articles: \nhttps://www.nasaspaceflight.com/?s=Starship\n\nHardcor",
+        "id": 6844809,
+        "language": "",
+        "link": "https://www.youtube.com/watch?v=Mx-Z-yyhORk",
+        "manual_status_code": 0,
+        "page_rating": 27,
+        "page_rating_contents": 86,
+        "page_rating_visits": 0,
+        "page_rating_votes": 0,
+        "permanent": false,
+        "source__id": 1013,
+        "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCSUu1lih2RifWkKtDOJdsBA",
+        "status_code": 0,
+        "tags": [],
+        "thumbnail": "https://i2.ytimg.com/vi/Mx-Z-yyhORk/hqdefault.jpg",
+        "title": "SPACEX LAUNCHES STARSHIP FLIGHT 16 - Launch & Booster Catch Attempt 2",
+        "vote": 0
+    }
+]

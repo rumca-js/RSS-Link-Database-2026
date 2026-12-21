@@ -1,0 +1,29 @@
+[
+    {
+        "age": null,
+        "album": "",
+        "author": "Julia McCoy",
+        "bookmarked": false,
+        "comments": [],
+        "date_created": "2026-12-20T17:09:52.581704+00:00",
+        "date_dead_since": null,
+        "date_published": "2026-12-20T15:00:09+00:00",
+        "description": "\ud83d\udc49 https://supercomputer.abacus.ai/fmj\n*\ud83e\udd1d SPONSOR: Abacus AI SuperComputer* \u2014 GPT 6.3 Astra, Opus 5.5 and Nano Banana 3 on one GPU-backed machine. $7 for the first month, $10/mo after.\n\n*A small AI model said this store had zero active customers. After 21 minutes of fine-tuning on one GPU, the same size model answered 283.*\n\nNo single model is best at everything, which is why a *mixture of models* wins. GPT 6.3 Astra plans, Opus 5.5 builds, Nano Banana 3 paints, and a fine-tuned Qwen model learns rules that live only in your data.\n\nWhat you'll learn:\n\u2705 How a 21-minute *LoRA fine-tune* took SQL accuracy from 27.5% to 65%\n\u2705 Which model *plans*, which builds, and which paints in each build\n\u2705 Four browser games built from one prompt each in 25 to 50 minutes\n\nWait until you see what the *AI mermaid* does when you talk to her.\n\n#AI #AITools #Founders\n\nABOUT\n\nJulia McCoy, founder of First Movers, was the first to build a clone of herself on YouTube that fully replaced her face and voice. Toda",
+        "id": 6844760,
+        "language": "en",
+        "link": "https://www.youtube.com/watch?v=5Y8RswbZtXI",
+        "manual_status_code": 0,
+        "page_rating": 27,
+        "page_rating_contents": 86,
+        "page_rating_visits": 0,
+        "page_rating_votes": 0,
+        "permanent": false,
+        "source__id": 947,
+        "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCqzK60-oUOEq36uU9B1MMUg",
+        "status_code": 0,
+        "tags": [],
+        "thumbnail": "https://i2.ytimg.com/vi/5Y8RswbZtXI/hqdefault.jpg",
+        "title": "AI Built a Playable 3D Shooter in 37 Minutes",
+        "vote": 0
+    }
+]
