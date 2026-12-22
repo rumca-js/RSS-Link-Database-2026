@@ -1,0 +1,29 @@
+[
+    {
+        "age": null,
+        "album": "",
+        "author": "ACCU Conference",
+        "bookmarked": false,
+        "comments": [],
+        "date_created": "2026-12-21T14:12:45.476436+00:00",
+        "date_dead_since": null,
+        "date_published": "2026-12-21T13:00:32+00:00",
+        "description": "ACCU Membership: https://tinyurl.com/ydnfkcyn\n---\n\nSoftware and Safety - Anthony Williams - ACCU 2026\n---\n\nSoftware is everywhere, not only in the form of applications that we use explicitly, but in everything from home appliances like toasters and fridges, light switches, and heating controls, to medical devices like pacemakers, transport such as cars and trains, and behind the scenes in the software used by all the public services and businesses around us. What do end users of our software think of when discussing whether software is \"safe\"? What are their expectations?\n\nHow does that map to what we do as developers? How can we ensure that we meet end user's expectations? What should we do as C++ developers?\n\nSlides: https://github.com/Digital-Medium/ACCU-On-Sea-Slides-2026\n---\n\nAnthony Williams\n\nAnthony Williams is the author of C++ Concurrency In Action, and a developer with over 25 years of experience, mostly using C++. He has been involved in the C++ standardization process sinc",
+        "id": 6844983,
+        "language": "en",
+        "link": "https://www.youtube.com/watch?v=CjsX-qdZxXk",
+        "manual_status_code": 0,
+        "page_rating": 27,
+        "page_rating_contents": 86,
+        "page_rating_visits": 0,
+        "page_rating_votes": 0,
+        "permanent": false,
+        "source__id": 421,
+        "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCJhay24LTpO1s4bIZxuIqKw",
+        "status_code": 0,
+        "tags": [],
+        "thumbnail": "https://i4.ytimg.com/vi/CjsX-qdZxXk/hqdefault.jpg",
+        "title": "Software and Safety - Anthony Williams - ACCU 2026",
+        "vote": 0
+    }
+]

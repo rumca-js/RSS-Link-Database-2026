@@ -1,0 +1,29 @@
+[
+    {
+        "age": null,
+        "album": "",
+        "author": "GitHub",
+        "bookmarked": false,
+        "comments": [],
+        "date_created": "2026-12-21T17:02:10.397521+00:00",
+        "date_dead_since": null,
+        "date_published": "2026-12-21T15:00:32+00:00",
+        "description": "Secret detection has a four-body problem: confidence, speed, performance under load, and cost. Pattern matching is fast and cheap, but it misses credentials without recognizable formats, while hosted LLMs aren\u2019t built for sub-second push latency or air-gapped environments. In this GitHub Universe 2026 demo, Erin Havens shows GitHub Secret Protection\u2019s AI-powered secret scanning bring detection to two new surfaces: push protection, where unstructured credentials are blocked before landing in a repository, and GitHub Enterprise Server (GHES), where detection runs fully on-premises with no hosted LLM required. \n\nSpeaker:\nErin Havens, Senior Product Manager, GitHub\n\nWatch more videos from GitHub Universe 2026: https://www.youtube.com/watch?v=AArI948SDz8&list=PLENrlACZ7mnU\n\n\u2014 CHAPTERS \u2014  \n\n00:00 Introduction to AI-detected secrets \n00:13 Historical context of password leaks \n03:01 The reality of credential exposure \n04:26 Scaling challenges in software development \n05:27 Intervening at pus",
+        "id": 6845060,
+        "language": "en",
+        "link": "https://www.youtube.com/watch?v=V2didSQ2Leo",
+        "manual_status_code": 0,
+        "page_rating": 27,
+        "page_rating_contents": 86,
+        "page_rating_visits": 0,
+        "page_rating_votes": 0,
+        "permanent": false,
+        "source__id": 1005,
+        "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC7c3Kb6jYCRj4JOHHZTxKsQ",
+        "status_code": 0,
+        "tags": [],
+        "thumbnail": "https://i3.ytimg.com/vi/V2didSQ2Leo/hqdefault.jpg",
+        "title": "How GitHub solves the speed vs. accuracy problem in secret detection",
+        "vote": 0
+    }
+]

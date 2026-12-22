@@ -1,0 +1,29 @@
+[
+    {
+        "age": null,
+        "album": "",
+        "author": "Learn Linux TV",
+        "bookmarked": false,
+        "comments": [],
+        "date_created": "2026-12-21T17:30:36.169157+00:00",
+        "date_dead_since": null,
+        "date_published": "2026-12-21T16:00:16+00:00",
+        "description": "\ud83c\udf93 *Linux Foundation December Promo: Save up to 40% on Training and Certs!* Invest in Yourself (supports LLTV): https://learnlinux.link/get-certified\n\nLooking for an easier way to manage Docker containers? Arcane is a modern, open-source Docker management platform that provides a web-based interface for managing your containerized applications and self-hosted services.\n\nIn this hands-on tutorial, I'll walk you through installing Docker Community Edition, preparing your Linux server, and deploying Arcane using Docker Compose. We'll also put Arcane to work by deploying Uptime Kuma, a popular self-hosted monitoring solution, before taking a look around the Arcane dashboard.\n\n\ud83d\ude4c *If this video helped you out, buy Jay a coffee* \u2615 https://learnlinux.link/donate\n\n*Linux Stuff*\n  - Grab Some Linux Gear: https://merch.learnlinux.tv\n  - Support LLTV & Unlock Perks: https://learnlinux.link/patron\n  - Master Linux Troubleshooting (e-book): https://learnlinux.link/troubleshooting-ebook\n  - Launch a ",
+        "id": 6845063,
+        "language": "en",
+        "link": "https://www.youtube.com/watch?v=aPgjYa8qKEA",
+        "manual_status_code": 0,
+        "page_rating": 27,
+        "page_rating_contents": 86,
+        "page_rating_visits": 0,
+        "page_rating_votes": 0,
+        "permanent": false,
+        "source__id": 997,
+        "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCxQKHvKbmSzGMvUrVtJYnUA",
+        "status_code": 0,
+        "tags": [],
+        "thumbnail": "https://i2.ytimg.com/vi/aPgjYa8qKEA/hqdefault.jpg",
+        "title": "Portainer Alternative: Install Arcane With This Simple Guide",
+        "vote": 0
+    }
+]

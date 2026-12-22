@@ -1,0 +1,29 @@
+[
+    {
+        "age": null,
+        "album": "",
+        "author": "Samantha Cole",
+        "bookmarked": false,
+        "comments": [],
+        "date_created": "2026-12-21T16:02:11.556425+00:00",
+        "date_dead_since": null,
+        "date_published": "2026-12-21T15:22:45+00:00",
+        "description": "Important information about your dog's evolution inside.",
+        "id": 6845000,
+        "language": "en",
+        "link": "https://www.404media.co/years-of-flock-data-is-slated-for-deletion",
+        "manual_status_code": 0,
+        "page_rating": 29,
+        "page_rating_contents": 90,
+        "page_rating_visits": 0,
+        "page_rating_votes": 0,
+        "permanent": false,
+        "source__id": 5,
+        "source_url": "https://www.404media.co/rss",
+        "status_code": 0,
+        "tags": [],
+        "thumbnail": "https://images.unsplash.com/photo-1746570059127-26b2ad42ddbf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTc3M3wwfDF8c2VhcmNofDF8fGFscHJ8ZW58MHx8fHwxNzk3ODY1MTQxfDA&ixlib=rb-4.1.0&q=80&w=2000",
+        "title": "Years of Flock data is slated for deletion",
+        "vote": 0
+    }
+]

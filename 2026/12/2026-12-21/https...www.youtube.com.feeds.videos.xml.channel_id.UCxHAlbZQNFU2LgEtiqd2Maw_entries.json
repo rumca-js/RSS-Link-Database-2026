@@ -1,0 +1,29 @@
+[
+    {
+        "age": null,
+        "album": "",
+        "author": "C++ Weekly With Jason Turner",
+        "bookmarked": false,
+        "comments": [],
+        "date_created": "2026-12-21T17:34:31.897725+00:00",
+        "date_dead_since": null,
+        "date_published": "2026-12-21T16:29:51+00:00",
+        "description": "\u261f\u261f Awesome T-Shirts! Sponsors! Books! \u261f\u261f\n\nCLion is the JetBrains IDE for professional C and C++ development on Windows, Linux, and macOS. Run your agents, review every change they make, and decide what ships. CLion\u2019s code engine resolves every usage, dependency, and type, so you and your agents can navigate and refactor safely. Use the compiler, build system, and debugger you already have, with built-in cross-compilation and on-chip debugging for embedded work. Check out all the details and give it a try today!\n\nEpisode details: https://github.com/lefticus/cpp_weekly/issues/34\n\nT-SHIRTS AVAILABLE!\n\n\u25ba The best C++ T-Shirts anywhere! https://jason-turner-shop.fourthwall.com/\n\n\nWANT MORE JASON?\n\n\u25ba My Training Classes: http://emptycrate.com/training.html\n\u25ba Follow me on twitter: https://twitter.com/lefticus\n\n\nSUPPORT THE CHANNEL\n\n\u25ba Patreon: https://www.patreon.com/lefticus \n\u25ba Github Sponsors: https://github.com/sponsors/lefticus\n\u25ba Paypal Donation: https://www.paypal.com/donate/?hosted_butt",
+        "id": 6845064,
+        "language": "en",
+        "link": "https://www.youtube.com/watch?v=LkqnxLusLR8",
+        "manual_status_code": 0,
+        "page_rating": 27,
+        "page_rating_contents": 86,
+        "page_rating_visits": 0,
+        "page_rating_votes": 0,
+        "permanent": false,
+        "source__id": 48,
+        "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCxHAlbZQNFU2LgEtiqd2Maw",
+        "status_code": 0,
+        "tags": [],
+        "thumbnail": "https://i1.ytimg.com/vi/LkqnxLusLR8/hqdefault.jpg",
+        "title": "C++ Weekly - Ep 564 - Using `using`",
+        "vote": 0
+    }
+]
