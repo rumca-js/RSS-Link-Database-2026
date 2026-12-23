@@ -1,0 +1,29 @@
+[
+    {
+        "age": null,
+        "album": "",
+        "author": "Code Bullet",
+        "bookmarked": false,
+        "comments": [],
+        "date_created": "2026-12-22T03:06:39.837939+00:00",
+        "date_dead_since": null,
+        "date_published": "2026-12-22T00:38:44+00:00",
+        "description": "Click this link https://boot.dev/?promo=CODEBULLET and use my code CODEBULLET to get 25% off your first payment for boot.dev.\n\nTwitter: https://twitter.com/code_bullet\nDiscord: https://discord.gg/UZDMYx5\n\nArt created by @Dachi.art https://www.instagram.com/dachi.art\n\n\ud83c\udfb5 Copyrighted music licensed from Lickd. https://lickd.co\nThe Kids Aren't Alright by The Offspring, https://t.lickd.co/l/YbNnyOK0Lj6",
+        "id": 6845236,
+        "language": "en",
+        "link": "https://www.youtube.com/watch?v=jnKVe2eIlGo",
+        "manual_status_code": 0,
+        "page_rating": 27,
+        "page_rating_contents": 86,
+        "page_rating_visits": 0,
+        "page_rating_votes": 0,
+        "permanent": false,
+        "source__id": 980,
+        "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC0e3QhIYukixgh5VVpKHH9Q",
+        "status_code": 0,
+        "tags": [],
+        "thumbnail": "https://i3.ytimg.com/vi/jnKVe2eIlGo/hqdefault.jpg",
+        "title": "AI Learns to Fly a Car (Deep Reinforcement Learning)",
+        "vote": 0
+    }
+]

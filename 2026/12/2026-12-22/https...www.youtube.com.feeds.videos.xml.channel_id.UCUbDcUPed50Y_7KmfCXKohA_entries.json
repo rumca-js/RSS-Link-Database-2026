@@ -1,0 +1,29 @@
+[
+    {
+        "age": null,
+        "album": "",
+        "author": "James Bruton",
+        "bookmarked": false,
+        "comments": [],
+        "date_created": "2026-12-22T17:25:39.764418+00:00",
+        "date_dead_since": null,
+        "date_published": "2026-12-22T15:00:39+00:00",
+        "description": "Ad: Check out PCBWay for all your project needs! Get $10 off orders over $30 with code: PCBWay-JamesBruton-10 - https://www.pcbway.com/?from=JamesBruton\n\nIn this video I\u2019m going to build a robot which navigates by looking at image context. I will be running ROS2 on this robot, and there are many ready made ROS modules and vision models available for free. I\u2019m going to be using RTAB-Map which is short for real time Appearance-Based Mapping, and also trying to use NoMaD for navigation to a goal image through waypoint images.\n\nYou can support me on Patreon, join my Discord, or buy my Merchandise:\n***************************\nDiscord: https://discord.com/invite/fc6MedG7eW\nPatreon: https://www.patreon.com/xrobots\nMerch Store: https://james-bruton.teemill.com/collection/all-products/\n***************************\n\nOther socials:\n***************************\nInstagram: https://www.instagram.com/xrobotsuk\nFacebook: https://www.facebook.com/xrobotsuk/\n***************************\n\nAffiliate links -",
+        "id": 6845494,
+        "language": "en",
+        "link": "https://www.youtube.com/watch?v=8MEqwcVecgA",
+        "manual_status_code": 0,
+        "page_rating": 27,
+        "page_rating_contents": 86,
+        "page_rating_visits": 0,
+        "page_rating_votes": 0,
+        "permanent": false,
+        "source__id": 852,
+        "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCUbDcUPed50Y_7KmfCXKohA",
+        "status_code": 0,
+        "tags": [],
+        "thumbnail": "https://i1.ytimg.com/vi/8MEqwcVecgA/hqdefault.jpg",
+        "title": "Image and Depth Perception Context Location Robot",
+        "vote": 0
+    }
+]

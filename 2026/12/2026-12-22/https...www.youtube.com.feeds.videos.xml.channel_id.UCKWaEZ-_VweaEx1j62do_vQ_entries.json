@@ -1,0 +1,29 @@
+[
+    {
+        "age": null,
+        "album": "",
+        "author": "IBM Technology",
+        "bookmarked": false,
+        "comments": [],
+        "date_created": "2026-12-22T14:22:25.574571+00:00",
+        "date_dead_since": null,
+        "date_published": "2026-12-22T12:00:23+00:00",
+        "description": "Learn more about Streamhouse here \u2192 https://ibm.biz/~qOZEVD2qd\n\nETL isn't dead, but the way it runs is changing. Michael Dobson explains how streaming ETL combines continuous transformations, Apache Kafka, and Apache Flink to deliver current, governed data to AI agents. Learn why real-time data pipelines can overcome batch delays while preserving familiar ETL practices.\n\n00:00 \u2013 See Why AI Agents Need Current Data\n00:34 \u2013 Connect AI Agents to Multiple Data Sources\n01:05 \u2013 Understand Batch ETL and Its Limitations\n01:30 \u2013 Compare ETL vs. ELT Data Pipelines\n02:12 \u2013 See Why Streaming ETL Is Making a Comeback\n02:59 \u2013 Understand Streamhouse Architecture\n03:23 \u2013 Capture and Transport Events with CDC & Kafka\n04:30 \u2013 Transform and Govern Streaming Data\n06:36 \u2013 Build Continuous ETL with Apache Flink SQL\n08:18 \u2013 Deliver Trusted Real-Time Data to AI Agents\n\nAI news moves fast. Sign up for a monthly newsletter for AI updates from IBM \u2192 https://ibm.biz/~Z6MzkzZmB\n\nAI was used in the creation of the",
+        "id": 6845419,
+        "language": "en",
+        "link": "https://www.youtube.com/watch?v=uvnB5U1Iego",
+        "manual_status_code": 0,
+        "page_rating": 27,
+        "page_rating_contents": 86,
+        "page_rating_visits": 0,
+        "page_rating_votes": 0,
+        "permanent": false,
+        "source__id": 432,
+        "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCKWaEZ-_VweaEx1j62do_vQ",
+        "status_code": 0,
+        "tags": [],
+        "thumbnail": "https://i2.ytimg.com/vi/uvnB5U1Iego/hqdefault.jpg",
+        "title": "ETL Isn't Dead: Why AI Agents Need Real-Time Data Pipelines",
+        "vote": 0
+    }
+]

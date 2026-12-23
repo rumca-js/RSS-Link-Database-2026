@@ -1,0 +1,29 @@
+[
+    {
+        "age": null,
+        "album": "",
+        "author": "TechHut",
+        "bookmarked": false,
+        "comments": [],
+        "date_created": "2026-12-22T16:57:18.427947+00:00",
+        "date_dead_since": null,
+        "date_published": "2026-12-22T15:44:37+00:00",
+        "description": "\ud83d\udc30 Thanks to CodeRabbit for sponsoring this video! Try it free for 14 days - https://coderabbit.link/techhut-makrwatch-002\n\nI want one login for my self-hosted apps, and I want to host that login, too. I already use Pocket ID with Home Assistant and NetBird. This time I\u2019m adding Immich so I can get to my photos with the same passkey.\n\n\ud83d\udcdd Full written guide - https://techhut.tv/pocket-id-v3-immich\n\nI\u2019ll walk through upgrading Pocket ID from v2 to v3 on my VPS with Docker Compose, including the new cache volume, file permissions and environment settings. Then I\u2019ll turn the My Apps page into a dashboard and launch NetBird right from it.\n\nMy first Immich login failed. I left that in so you can see what I checked, how I linked Pocket ID to my existing Immich account, and what happened when I signed out and tried again.\n\nOne thing I\u2019d do differently here is take a backup first. Save both your Pocket ID data and your original encryption key. I\u2019d also register a second passkey on a separate dev",
+        "id": 6845486,
+        "language": "en",
+        "link": "https://www.youtube.com/watch?v=owEeWpFxJIs",
+        "manual_status_code": 0,
+        "page_rating": 27,
+        "page_rating_contents": 86,
+        "page_rating_visits": 0,
+        "page_rating_votes": 0,
+        "permanent": false,
+        "source__id": 430,
+        "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCjSEJkpGbcZhvo0lr-44X_w",
+        "status_code": 0,
+        "tags": [],
+        "thumbnail": "https://i4.ytimg.com/vi/owEeWpFxJIs/hqdefault.jpg",
+        "title": "One Login for My Self-Hosted Apps (Pocket ID v3)",
+        "vote": 0
+    }
+]
