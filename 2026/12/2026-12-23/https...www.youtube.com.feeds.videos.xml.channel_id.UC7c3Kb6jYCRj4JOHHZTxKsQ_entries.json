@@ -1,0 +1,29 @@
+[
+    {
+        "age": null,
+        "album": "",
+        "author": "GitHub",
+        "bookmarked": false,
+        "comments": [],
+        "date_created": "2026-12-23T17:14:09.221850+00:00",
+        "date_dead_since": null,
+        "date_published": "2026-12-23T15:00:26+00:00",
+        "description": "In episode 10 of The GitHub Podcast Season 2, Cassidy Williams sits down with Tala from GitHub's Business Insights team to unpack the Octoverse 2026 report. Tala breaks down the \"hockey stick\" surge in developer activity starting in June driven by infrastructure-backed agentic workflows rather than vibe coding, as agent-authored pull requests climbed from roughly 17% in March to over 40% by September. They explore how code review, security, and task-specific model choice are reshaping software development inside and outside tech, plus bold 2027 predictions and open source picks.\n\nLinks mentioned in the episode: \nOctoverse 2026: https://octoverse.github.com \nI Have ADHD: https://github.com/ayghri/i-have-adhd \nGati: https://github.com/nirajbhusal/gati-alerts \n\n\u2014 CHAPTERS \u2014  \n\n00:00 Introduction to the GitHub Podcast\n00:48 Understanding GitHub Business Insights\n03:08 Overview of the Octoverse report\n04:56 The year of developer momentum\n07:42 The rise of agentic workflows\n15:40 Developer ",
+        "id": 6845893,
+        "language": "en",
+        "link": "https://www.youtube.com/watch?v=8yOpC2schvk",
+        "manual_status_code": 0,
+        "page_rating": 27,
+        "page_rating_contents": 86,
+        "page_rating_visits": 0,
+        "page_rating_votes": 0,
+        "permanent": false,
+        "source__id": 1005,
+        "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC7c3Kb6jYCRj4JOHHZTxKsQ",
+        "status_code": 0,
+        "tags": [],
+        "thumbnail": "https://i1.ytimg.com/vi/8yOpC2schvk/hqdefault.jpg",
+        "title": "What Octoverse 2026 reveals about AI agents and developer growth | S02E10 | The GitHub Podcast",
+        "vote": 0
+    }
+]
