@@ -1,0 +1,29 @@
+[
+    {
+        "age": null,
+        "album": "",
+        "author": "GitHub",
+        "bookmarked": false,
+        "comments": [],
+        "date_created": "2026-12-25T21:51:42.616585+00:00",
+        "date_dead_since": null,
+        "date_published": "2026-12-25T15:00:30+00:00",
+        "description": "Learn how GitHub Copilot Fusion decides when to use a single model and when to combine multiple models for demanding tasks. In this GitHub Copilot Day session, Product Manager Nhu Do walks through the engineering behind model routing and orchestration, from the Hydra task intent classifier and sticky multi-turn routing to single, cascade, and critique execution patterns. See how standard, high, and max effort levels balance quality, latency, and cost, and how Copilot Fusion supports the latest models like GPT 6.3 Astra across your favorite Copilot surfaces. \n\nSpeaker: Nhu Do, GitHub\n\n\u2014 CHAPTERS \u2014\n\n00:00 Welcome and Copilot Fusion overview\n01:49 The model selection challenge\n03:29 Early auto model selection and scalability\n04:52 Developer feedback, trust, and model bias\n07:21 Hydra task classifier and sticky routing\n09:20 Project Hydra Fusion and enterprise governance\n11:13 How Copilot Fusion routes each task\n12:11 Standard, high, and max effort levels\n13:06 Single, cascade, and critiq",
+        "id": 6846321,
+        "language": "en",
+        "link": "https://www.youtube.com/watch?v=8guZ2QbuBA8",
+        "manual_status_code": 0,
+        "page_rating": 27,
+        "page_rating_contents": 86,
+        "page_rating_visits": 0,
+        "page_rating_votes": 0,
+        "permanent": false,
+        "source__id": 1005,
+        "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC7c3Kb6jYCRj4JOHHZTxKsQ",
+        "status_code": 0,
+        "tags": [],
+        "thumbnail": "https://i1.ytimg.com/vi/8guZ2QbuBA8/hqdefault.jpg",
+        "title": "Copilot Fusion: how we built frontier quality at a fraction of the cost | GitHub Copilot Day",
+        "vote": 0
+    }
+]
