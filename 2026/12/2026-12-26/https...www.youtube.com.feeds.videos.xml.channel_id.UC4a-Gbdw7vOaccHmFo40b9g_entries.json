@@ -1,0 +1,29 @@
+[
+    {
+        "age": null,
+        "album": "",
+        "author": "Khan Academy",
+        "bookmarked": false,
+        "comments": [],
+        "date_created": "2026-12-26T16:19:23.760408+00:00",
+        "date_dead_since": null,
+        "date_published": "2026-12-26T14:02:36+00:00",
+        "description": "Starlight reveals properties of stars, including their surface temperature, luminosity, chemical composition, and movement. Hotter stars glow blue, while cooler stars glow red. A star's apparent brightness depends on both its distance and its true energy output, known as luminosity. Plotting surface temperature against luminosity on the Hertzsprung-Russell (HR) diagram organizes stars into distinct categories. Most stars lie along the diagonal main sequence, where a star's mass determines its position, brightness, temperature, and lifespan. The HR diagram also identifies giants, supergiants, and white dwarfs.\n\nSections:\n00:00 - Color tells a star's surface temperature\n02:49 - Brightness, luminosity, and distance\n04:47 - What a star's spectrum tells us\n06:10 - The H-R diagram\n07:21 - Linear vs log scale\n10:01 - Main sequence, giants, and white dwarfs\n12:06 - How big are stars?\n12:57 - Mass determines a star's life cycle\n\n------------------\n\nKhan Academy is a nonprofit organization with",
+        "id": 6846428,
+        "language": "en",
+        "link": "https://www.youtube.com/watch?v=Ty2HMuufCXA",
+        "manual_status_code": 0,
+        "page_rating": 27,
+        "page_rating_contents": 86,
+        "page_rating_visits": 0,
+        "page_rating_votes": 0,
+        "permanent": false,
+        "source__id": 977,
+        "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC4a-Gbdw7vOaccHmFo40b9g",
+        "status_code": 0,
+        "tags": [],
+        "thumbnail": "https://i1.ytimg.com/vi/Ty2HMuufCXA/hqdefault.jpg",
+        "title": "Stars (part 2) | Earth and space science | Khan Academy",
+        "vote": 0
+    }
+]

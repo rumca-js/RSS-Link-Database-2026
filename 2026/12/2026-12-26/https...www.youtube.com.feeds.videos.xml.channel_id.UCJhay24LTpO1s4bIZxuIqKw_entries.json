@@ -1,0 +1,29 @@
+[
+    {
+        "age": null,
+        "album": "",
+        "author": "ACCU Conference",
+        "bookmarked": false,
+        "comments": [],
+        "date_created": "2026-12-26T13:50:58.864322+00:00",
+        "date_dead_since": null,
+        "date_published": "2026-12-26T13:00:02+00:00",
+        "description": "ACCU Membership: https://tinyurl.com/ydnfkcyn\n---\n\nWhere Does constexpr Start and Where It Ends - Hana Dus\u00edkov\u00e1 - ACCU 2026\n---\n\nIn this talk I will talk how constant evaluated code is evaluated in C++ as it is developed. What it is capable of, what still is not possible to do. What should be and what shouldn't be and why. I hope to show you some obscure bits of the language and mostly to have fun. \n\nSlides: https://github.com/Digital-Medium/ACCU-On-Sea-Slides-2026\n---\n\nHana Dus\u00edkov\u00e1\nVideo Sponsored By JetBrains, Bloomberg Engineering & HRT\n---\n\nThe ACCU Conference is the annual conference of the ACCU membership, but is open to any and all who wish to attend. The tagline for the ACCU is 'Professionalism in Programming', which captures the whole spectrum of programming languages, tools, techniques and processes involved in advancing our craft. While there remains a core of C and C++ - with many members participating in respective ISO standards bodies - the conference, like the organisa",
+        "id": 6846406,
+        "language": "en",
+        "link": "https://www.youtube.com/watch?v=Q6_JIYsMI7g",
+        "manual_status_code": 0,
+        "page_rating": 27,
+        "page_rating_contents": 86,
+        "page_rating_visits": 0,
+        "page_rating_votes": 0,
+        "permanent": false,
+        "source__id": 421,
+        "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCJhay24LTpO1s4bIZxuIqKw",
+        "status_code": 0,
+        "tags": [],
+        "thumbnail": "https://i2.ytimg.com/vi/Q6_JIYsMI7g/hqdefault.jpg",
+        "title": "Where Does constexpr Start and Where It Ends - Hana Dus\u00edkov\u00e1 - ACCU 2026",
+        "vote": 0
+    }
+]
