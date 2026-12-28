@@ -1,0 +1,29 @@
+[
+    {
+        "age": null,
+        "album": "",
+        "author": "James Bruton",
+        "bookmarked": false,
+        "comments": [],
+        "date_created": "2026-12-27T16:17:08.421876+00:00",
+        "date_dead_since": null,
+        "date_published": "2026-12-27T13:29:00+00:00",
+        "description": "I built a robot with a big eyeball on top. \nIt uses an Intel Realsense depth camera which can measure the depth from the camera to each pixel so it can work out how far away specific objects are.\nDriving the robot around in the environment and recording 3D images allows us to assemble the images into a 3D point cloud of the whole environment.\nThe robot drives holonomically so it can move in any direction without changing orientation. \nDriving and moving the eye around is very useful for getting a good view of features we want to map in the environment.\nThe robot can then navigate back to specific features it\u2019s seen by matching images with new input images or text on objects.\n\nYou can support me on Patreon, join my Discord, or buy my Merchandise:\n***************************\nDiscord: https://discord.com/invite/fc6MedG7eW\nPatreon: https://www.patreon.com/xrobots\nMerch Store: https://james-bruton.teemill.com/collection/all-products/\n***************************\n\nOther socials:\n************",
+        "id": 6846583,
+        "language": "en",
+        "link": "https://www.youtube.com/shorts/MZLxCS5Z_I4",
+        "manual_status_code": 0,
+        "page_rating": 27,
+        "page_rating_contents": 86,
+        "page_rating_visits": 0,
+        "page_rating_votes": 0,
+        "permanent": false,
+        "source__id": 852,
+        "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCUbDcUPed50Y_7KmfCXKohA",
+        "status_code": 0,
+        "tags": [],
+        "thumbnail": "https://i2.ytimg.com/vi/MZLxCS5Z_I4/hqdefault.jpg",
+        "title": "Big Looky Eyeball Robot",
+        "vote": 0
+    }
+]

@@ -1,0 +1,29 @@
+[
+    {
+        "age": null,
+        "album": "",
+        "author": "IBM Technology",
+        "bookmarked": false,
+        "comments": [],
+        "date_created": "2026-12-27T13:59:08.454823+00:00",
+        "date_dead_since": null,
+        "date_published": "2026-12-27T12:00:07+00:00",
+        "description": "Learn more about Medallion Architecture here \u2192 https://ibm.biz/~HzxNVscLI\n\nAI agents can act in milliseconds and still make decisions using stale data. Shelby Fink explains how Medallion Architecture refines data through Bronze, Silver, and Gold, and why scheduled pipelines can delay that process. Learn how streaming data, continuous refinement, and governance help deliver current, trusted information to real-time AI agents.\n\n00:00 \u2013 Why AI Agents Need Real-Time Medallion Data\n00:42 \u2013 Understand How Agentic AI Changes Data Requirements\n01:27 \u2013 Explain Bronze, Silver & Gold Data Layers\n02:13 \u2013 Find Delays in Scheduled Medallion Pipelines\n02:41 \u2013 See Why Stale Data Creates AI Agent Problems\n03:18 \u2013 Follow a Real-Time Fraud Detection Example\n04:30 \u2013 Separate Medallion Architecture from Batch Delays\n04:49 \u2013 Understand Streamhouse Architecture\n05:20 \u2013 Build the 5 Pillars of Continuous Data Processing\n06:08 \u2013 Move from Bronze to Gold Continuously\n\nAI news moves fast. Sign up for a monthly n",
+        "id": 6846574,
+        "language": "en",
+        "link": "https://www.youtube.com/watch?v=AM5A4yig7UY",
+        "manual_status_code": 0,
+        "page_rating": 27,
+        "page_rating_contents": 86,
+        "page_rating_visits": 0,
+        "page_rating_votes": 0,
+        "permanent": false,
+        "source__id": 432,
+        "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCKWaEZ-_VweaEx1j62do_vQ",
+        "status_code": 0,
+        "tags": [],
+        "thumbnail": "https://i2.ytimg.com/vi/AM5A4yig7UY/hqdefault.jpg",
+        "title": "How Does Medallion Architecture Deliver Real-Time Data to AI Agents?",
+        "vote": 0
+    }
+]
