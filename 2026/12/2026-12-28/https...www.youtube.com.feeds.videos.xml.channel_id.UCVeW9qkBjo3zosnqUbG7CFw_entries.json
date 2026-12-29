@@ -1,0 +1,29 @@
+[
+    {
+        "age": null,
+        "album": "",
+        "author": "John Hammond",
+        "bookmarked": false,
+        "comments": [],
+        "date_created": "2026-12-28T19:05:49.074221+00:00",
+        "date_dead_since": null,
+        "date_published": "2026-12-28T17:40:30+00:00",
+        "description": "Malware using the real Stripe API for command and control. There's no sketchy attacker domain in the network traffic, only encrypted requests to api.stripe.com.\n\nResearch credit to Assaf Morag and the team at Flare.\n\nFull video: https://youtu.be/uOl963VB3oA?si=zHP2SUQtl7TvHJKL",
+        "id": 6846907,
+        "language": "en",
+        "link": "https://www.youtube.com/shorts/VShPYu3RlI4",
+        "manual_status_code": 0,
+        "page_rating": 27,
+        "page_rating_contents": 86,
+        "page_rating_visits": 0,
+        "page_rating_votes": 0,
+        "permanent": false,
+        "source__id": 959,
+        "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCVeW9qkBjo3zosnqUbG7CFw",
+        "status_code": 0,
+        "tags": [],
+        "thumbnail": "https://i3.ytimg.com/vi/VShPYu3RlI4/hqdefault.jpg",
+        "title": "Stripe Turned C2",
+        "vote": 0
+    }
+]

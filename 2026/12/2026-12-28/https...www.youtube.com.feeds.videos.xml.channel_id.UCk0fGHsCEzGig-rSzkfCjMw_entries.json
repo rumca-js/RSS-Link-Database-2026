@@ -1,0 +1,29 @@
+[
+    {
+        "age": null,
+        "album": "",
+        "author": "The Engineering Mindset",
+        "bookmarked": false,
+        "comments": [],
+        "date_created": "2026-12-28T16:27:40.438034+00:00",
+        "date_dead_since": null,
+        "date_published": "2026-12-28T16:00:11+00:00",
+        "description": "How do diodes work? Design PCB's with Altium:\ud83d\udc49 http://altium.com/yt/engineeringmindset\nConnect four diodes in a bridge rectifier and you can convert AC to DC. But did you know that even an ordinary silicon diode gives off light?\n\nWe\u2019ll use a modified camera to see its faint infrared glow and look inside the PN junction to find out where that light comes from and why current flows more easily in one direction.\n\nYou\u2019ll learn how to identify the anode and cathode, test a diode with a multimeter and read its current\u2013voltage (I\u2013V) curve. We\u2019ll also see how a flyback diode protects a MOSFET from voltage spikes and why a Raspberry Pi uses both Schottky and TVS diodes.\n\nFinally, we\u2019ll try the LED experiment in reverse. If electricity can make an LED light up, can shining a light on it generate a voltage?\n\n\ud83d\udcd8 Join my free engineering newsletter and I\u2019ll send you the illustrated PDF guide to diodes \ud83d\udc49 https://engmind.info/Get-Diode-PDF\n\n\ud83c\udf81 Design, review, and manage PCBs in one connected environme",
+        "id": 6846858,
+        "language": "en",
+        "link": "https://www.youtube.com/watch?v=zvXCjDZU8l8",
+        "manual_status_code": 0,
+        "page_rating": 27,
+        "page_rating_contents": 86,
+        "page_rating_visits": 0,
+        "page_rating_votes": 0,
+        "permanent": false,
+        "source__id": 961,
+        "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCk0fGHsCEzGig-rSzkfCjMw",
+        "status_code": 0,
+        "tags": [],
+        "thumbnail": "https://i3.ytimg.com/vi/zvXCjDZU8l8/hqdefault.jpg",
+        "title": "How Diodes REALLY Work",
+        "vote": 0
+    }
+]

@@ -1,0 +1,29 @@
+[
+    {
+        "age": null,
+        "album": "",
+        "author": "GitHub",
+        "bookmarked": false,
+        "comments": [],
+        "date_created": "2026-12-28T16:45:16.544624+00:00",
+        "date_dead_since": null,
+        "date_published": "2026-12-28T15:00:01+00:00",
+        "description": "Follow a chain of GitHub Copilot automations that uses a web app like a real user, files bug reports with screenshots, reproduces failures, and proposes fixes before customers ever hit them. In this GitHub Copilot Day session, Burke Holland breaks down intimidating AI terminology, loops, graphs, and factories, and shows how testing, Copilot Fusion, and automatic Copilot code review connect each step. With repository rules and human merge gates still in control, you only step in once a pull request is verified and ready to ship. \n\nSpeaker: Burke Holland, GitHub \n\n\u2014 CHAPTERS \u2014\n\n00:00 What self-testing software really means\n00:47 AI agent jargon and terminology\n02:25 Loops and local Copilot automations\n03:57 Graphs and multi-agent orchestration\n04:41 Agent graphs and GitHub Copilot projects\n07:01 Purpose-built AI agent factories\n09:16 Bug-finding dogfooding automation setup\n10:52 Automated bug fixes with Copilot Fusion\n12:33 Automatic GitHub Copilot code review\n13:05 Live bug report and ",
+        "id": 6846883,
+        "language": "en",
+        "link": "https://www.youtube.com/watch?v=lXG4i35W9-E",
+        "manual_status_code": 0,
+        "page_rating": 27,
+        "page_rating_contents": 86,
+        "page_rating_visits": 0,
+        "page_rating_votes": 0,
+        "permanent": false,
+        "source__id": 1005,
+        "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC7c3Kb6jYCRj4JOHHZTxKsQ",
+        "status_code": 0,
+        "tags": [],
+        "thumbnail": "https://i1.ytimg.com/vi/lXG4i35W9-E/hqdefault.jpg",
+        "title": "Building a self-testing web app with GitHub Copilot automations",
+        "vote": 0
+    }
+]

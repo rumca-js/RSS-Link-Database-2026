@@ -1,0 +1,29 @@
+[
+    {
+        "age": null,
+        "album": "",
+        "author": "ACCU Conference",
+        "bookmarked": false,
+        "comments": [],
+        "date_created": "2026-12-28T13:58:58.637478+00:00",
+        "date_dead_since": null,
+        "date_published": "2026-12-28T13:00:33+00:00",
+        "description": "ACCU Membership: https://tinyurl.com/ydnfkcyn\n---\n\nWhat Your Allocator Is Doing to Your C++ Program? - Sejal Gupta - ACCU 2026\n---\n\nDynamic memory allocation is often treated as an implementation detail in C++ programs. Yet in practice, allocator behaviour strongly influences performance, scalability, memory usage, and even correctness. Seemingly unrelated symptoms -latency spikes, memory bloat, allocator contention, or hard-to-reproduce crashes -are frequently rooted in allocation patterns rather than algorithms.\n\nThrough this talk we'll examine what actually happens when C++ code allocates memory at runtime. We'll explore how common allocation strategies interact with object lifetime, threading, and cache locality, and how allocator behavior can amplify design decisions made at the C++ level.\n\nWe discuss how patterns such as short-lived allocations, shared ownership, and hidden allocation boundaries can lead to fragmentation, contention, and unpredictable performance.\n\nAttendees wil",
+        "id": 6846830,
+        "language": "en",
+        "link": "https://www.youtube.com/watch?v=0WppYNtC9lE",
+        "manual_status_code": 0,
+        "page_rating": 27,
+        "page_rating_contents": 86,
+        "page_rating_visits": 0,
+        "page_rating_votes": 0,
+        "permanent": false,
+        "source__id": 421,
+        "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCJhay24LTpO1s4bIZxuIqKw",
+        "status_code": 0,
+        "tags": [],
+        "thumbnail": "https://i1.ytimg.com/vi/0WppYNtC9lE/hqdefault.jpg",
+        "title": "What Your Allocator Is Doing to Your C++ Program? - Sejal Gupta - ACCU 2026",
+        "vote": 0
+    }
+]
