@@ -1,0 +1,29 @@
+[
+    {
+        "age": null,
+        "album": "",
+        "author": "Joshua Fluke",
+        "bookmarked": false,
+        "comments": [],
+        "date_created": "2026-12-29T16:50:08.651932+00:00",
+        "date_dead_since": null,
+        "date_published": "2026-12-29T15:18:00+00:00",
+        "description": "If using AI at work saves you four hours a day, why are you still there at 5 p.m.?\nI went looking for the raise that was supposed to come with all this AI productivity. I found a hiring freeze.\n\nRemember when artificial intelligence was going to get rid of all the boring, repetitive parts of your job so you could spend more time being creative? Apparently the creative part is figuring out how to fit the graphic designer's job, the web developer's job and half the sales department into your marketing position.\n\nWe had to come back to the office because management was concerned about productivity. Okay, I just did eight hours of work in four. I'd like to reopen the discussion about where I'm going to spend the rest of the day.\n\nFast Company covered a report from Anthropic that put some numbers behind this. Among employees who answered Anthropic's survey of Claude users, 70% reported large productivity gains from AI. Only 49% expected AI to increase their earnings over the next few years",
+        "id": 6847193,
+        "language": "en-US",
+        "link": "https://www.youtube.com/watch?v=yUDw7Og3DRU",
+        "manual_status_code": 0,
+        "page_rating": 27,
+        "page_rating_contents": 86,
+        "page_rating_visits": 0,
+        "page_rating_votes": 0,
+        "permanent": false,
+        "source__id": 169,
+        "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC-91UA-Xy2Cvb98deRXuggA",
+        "status_code": 0,
+        "tags": [],
+        "thumbnail": "https://i2.ytimg.com/vi/yUDw7Og3DRU/hqdefault.jpg",
+        "title": "AI Was Supposed to Make Our Lives Easier",
+        "vote": 0
+    }
+]

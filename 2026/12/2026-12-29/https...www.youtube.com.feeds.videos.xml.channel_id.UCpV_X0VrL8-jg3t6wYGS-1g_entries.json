@@ -1,0 +1,29 @@
+[
+    {
+        "age": null,
+        "album": "",
+        "author": "1littlecoder",
+        "bookmarked": false,
+        "comments": [],
+        "date_created": "2026-12-29T21:38:37.261211+00:00",
+        "date_dead_since": null,
+        "date_published": "2026-12-29T20:43:47+00:00",
+        "description": "Reverse engineering Claude Desktop\u2019s Umber Finch module revealed 185 distinct device inspection capabilities across Windows, macOS and Linux.\n\nThese include:\n- Hardware and firmware identifiers\n- Keyboard and mouse event counts\n- Security configurations and antivirus status\n- Virtual machine and debugger detection\n- Network and process information\nAnthropic says this was a limited anti-abuse experiment targeting account farms and unauthorized resellers. It maintains that chats weren't accessed and the experiment has been disabled.\n\nThe bigger question is whether client-side fingerprinting at this scale is justified for abuse prevention without explicit user disclosure.\n\nResearch by Symbolic Software.\n\nWhere do you draw the line between telemetry and spyware?\n\n#ClaudeAI #Anthropic #ReverseEngineering #DeviceFingerprinting #InfoSec #ApplicationSecurity #PrivacyEngineering #UmberFinch\n\n\n\n\n\u2764\ufe0f If you want to support the channel \u2764\ufe0f\nSupport here:\nPatreon - https://www.patreon.com/1littlecode",
+        "id": 6847248,
+        "language": "en",
+        "link": "https://www.youtube.com/shorts/DYkQU9GVsL4",
+        "manual_status_code": 0,
+        "page_rating": 27,
+        "page_rating_contents": 86,
+        "page_rating_visits": 0,
+        "page_rating_votes": 0,
+        "permanent": false,
+        "source__id": 948,
+        "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCpV_X0VrL8-jg3t6wYGS-1g",
+        "status_code": 0,
+        "tags": [],
+        "thumbnail": "https://i1.ytimg.com/vi/DYkQU9GVsL4/hqdefault.jpg",
+        "title": "\u203c\ufe0f #Anthropic caught spying on its users! \ud83d\udea9\u203c\ufe0f\u203c\ufe0f",
+        "vote": 0
+    }
+]

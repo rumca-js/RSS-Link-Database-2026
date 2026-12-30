@@ -1,0 +1,29 @@
+[
+    {
+        "age": null,
+        "album": "",
+        "author": "Learn Linux TV",
+        "bookmarked": false,
+        "comments": [],
+        "date_created": "2026-12-29T16:28:42.080753+00:00",
+        "date_dead_since": null,
+        "date_published": "2026-12-29T16:00:35+00:00",
+        "description": "\ud83c\udf93 *Linux Foundation December Promo: Save up to 40% on Training and Certs!* Invest in Yourself (supports LLTV): https://learnlinux.link/get-certified\n\nLearn how to install Debian Linux with this complete, step-by-step installation tutorial! Whether you're switching to Linux for the first time, exploring a new Linux distribution, or looking to set up a reliable Debian workstation, this guide will walk you through the process.\n\nIn this tutorial, you'll learn the differences between Debian Stable, Testing, and Unstable, how to choose the right Debian installer, and how to try Debian Linux before installing it on your computer.\n\nWe'll also walk through two different Debian installation methods: the Live Installer and the traditional Debian Network Installer (Netinstall), so you can choose the installation method that works best for you.\n\n\ud83d\ude4c *If this video helped you out, buy Jay a coffee* \u2615 https://learnlinux.link/donate\n\n*Linux Stuff*\n  - LLTV Merch Shop: https://merch.learnlinux.tv\n  - Be",
+        "id": 6847169,
+        "language": "en",
+        "link": "https://www.youtube.com/watch?v=b_P3KmgXDcE",
+        "manual_status_code": 0,
+        "page_rating": 27,
+        "page_rating_contents": 86,
+        "page_rating_visits": 0,
+        "page_rating_votes": 0,
+        "permanent": false,
+        "source__id": 997,
+        "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCxQKHvKbmSzGMvUrVtJYnUA",
+        "status_code": 0,
+        "tags": [],
+        "thumbnail": "https://i3.ytimg.com/vi/b_P3KmgXDcE/hqdefault.jpg",
+        "title": "How to Install Debian Linux: The Ultimate Installation Guide",
+        "vote": 0
+    }
+]

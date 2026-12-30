@@ -1,0 +1,29 @@
+[
+    {
+        "age": null,
+        "album": "",
+        "author": "GitHub",
+        "bookmarked": false,
+        "comments": [],
+        "date_created": "2026-12-29T16:49:20.723071+00:00",
+        "date_dead_since": null,
+        "date_published": "2026-12-29T15:00:36+00:00",
+        "description": "Separate where you write code from where your agents run using remote and cloud agents across GitHub Copilot experiences, including VS Code. In this GitHub Copilot Day session, VS Code developer Rob Lourens shows how to break free from single-window local sessions so your agents keep running even when you close your laptop lid. Watch live demos syncing one active agent across the VS Code editor, the Agents window, GitHub Mobile, a remote Windows VM, and the Copilot CLI, all powered by the open Agent Host Protocol. \n\nSpeaker: Rob Lourens, VS Code team \n\n\u2014 CHAPTERS \u2014\n\n00:00 The single-window Agent problem\n00:47 Local, remote, and cloud Agent options\n01:34 VS Code editor and Agents window sync\n02:41 Sharing local Agents to GitHub Mobile\n03:39 Remote Agents on a Windows VM\n05:29 Cloud sandboxes and Copilot CLI sessions\n07:08 Inside the open Agent Host Protocol\n09:00 Multi-client Agent workflows recap\n\n#GitHubCopilot #VSCode #AIAgents \n\nStay up-to-date on all things GitHub by connecting wi",
+        "id": 6847191,
+        "language": "en",
+        "link": "https://www.youtube.com/watch?v=88EIL2YEXsU",
+        "manual_status_code": 0,
+        "page_rating": 27,
+        "page_rating_contents": 86,
+        "page_rating_visits": 0,
+        "page_rating_votes": 0,
+        "permanent": false,
+        "source__id": 1005,
+        "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC7c3Kb6jYCRj4JOHHZTxKsQ",
+        "status_code": 0,
+        "tags": [],
+        "thumbnail": "https://i1.ytimg.com/vi/88EIL2YEXsU/hqdefault.jpg",
+        "title": "How to share local and remote agent sessions across VS Code, CLI, and mobile",
+        "vote": 0
+    }
+]

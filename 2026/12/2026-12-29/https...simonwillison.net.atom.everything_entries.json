@@ -1,0 +1,29 @@
+[
+    {
+        "age": null,
+        "album": "",
+        "author": "Simon Willison",
+        "bookmarked": false,
+        "comments": [],
+        "date_created": "2026-12-29T21:43:13.484081+00:00",
+        "date_dead_since": null,
+        "date_published": "2026-12-29T20:24:35+00:00",
+        "description": null,
+        "id": 6847252,
+        "language": "en-us",
+        "link": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective",
+        "manual_status_code": 0,
+        "page_rating": 28,
+        "page_rating_contents": 88,
+        "page_rating_visits": 0,
+        "page_rating_votes": 0,
+        "permanent": false,
+        "source__id": 423,
+        "source_url": "https://simonwillison.net/atom/everything",
+        "status_code": 0,
+        "tags": [],
+        "thumbnail": "https://static.simonwillison.net/static/2026/datasette-advent-grid.webp",
+        "title": "Datasette video advent calendar retrospective",
+        "vote": 0
+    }
+]
