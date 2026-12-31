@@ -1,0 +1,29 @@
+[
+    {
+        "age": null,
+        "album": "",
+        "author": "OpenAI",
+        "bookmarked": false,
+        "comments": [],
+        "date_created": "2026-12-31T00:55:02.667157+00:00",
+        "date_dead_since": null,
+        "date_published": "2026-12-30T22:48:47+00:00",
+        "description": "You can now prototype and preview iPhone apps from your iPhone. \n\nOn desktop or mobile, describe your iOS app idea in Codex Cloud, interact with a live preview right alongside your chat, and iterate as you go. No Xcode setup required.\n\nPreviews support iPhone and iPad app development. On ChatGPT Plus, Pro, or Business plans, select a cloud environment in Codex and start building.",
+        "id": 6847598,
+        "language": "en",
+        "link": "https://www.youtube.com/watch?v=jL8TOX4IxLQ",
+        "manual_status_code": 0,
+        "page_rating": 27,
+        "page_rating_contents": 86,
+        "page_rating_visits": 0,
+        "page_rating_votes": 0,
+        "permanent": false,
+        "source__id": 935,
+        "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A",
+        "status_code": 0,
+        "tags": [],
+        "thumbnail": "https://i3.ytimg.com/vi/jL8TOX4IxLQ/hqdefault.jpg",
+        "title": "Preview iOS apps in Codex Cloud",
+        "vote": 0
+    }
+]
