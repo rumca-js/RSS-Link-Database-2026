@@ -1,0 +1,29 @@
+[
+    {
+        "age": null,
+        "album": "",
+        "author": "ACCU Conference",
+        "bookmarked": false,
+        "comments": [],
+        "date_created": "2026-12-31T14:10:44.335930+00:00",
+        "date_dead_since": null,
+        "date_published": "2026-12-31T13:00:11+00:00",
+        "description": "ACCU Membership: https://tinyurl.com/ydnfkcyn\n---\n\nThe Code is Documentation Enough - Tina Ulbrich - ACCU 2026\n---\n\n\"The compiler does not read comments, and neither do I\u201d - Bjarne Stroustrup\n\nComments have a lot of downsides. Not only does the compiler not read them, most developers don\u2019t either. So, comments have the tendency to get out of sync with the code quickly. The solution seems to not write comments at all. Self-documenting code is the goal for many developers. But how can we actually achieve this? Are there instances where it\u2019s simply not possible? In this talk, I want to share different techniques to increase the likelihood of self-documented code. We will look into how to name variables and functions, how language features can increase readability and how unit tests can serve as documentation of how the code should be used. Lastly, we are going to explore instances of where a comment is useful and how to write a good one.\n\nSlides: https://github.com/Digital-Medium/ACCU-On",
+        "id": 6847729,
+        "language": "en",
+        "link": "https://www.youtube.com/watch?v=VjyHKEck_xc",
+        "manual_status_code": 0,
+        "page_rating": 27,
+        "page_rating_contents": 86,
+        "page_rating_visits": 0,
+        "page_rating_votes": 0,
+        "permanent": false,
+        "source__id": 421,
+        "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCJhay24LTpO1s4bIZxuIqKw",
+        "status_code": 0,
+        "tags": [],
+        "thumbnail": "https://i3.ytimg.com/vi/VjyHKEck_xc/hqdefault.jpg",
+        "title": "The Code is Documentation Enough - Tina Ulbrich - ACCU 2026",
+        "vote": 0
+    }
+]

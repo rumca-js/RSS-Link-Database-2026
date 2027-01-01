@@ -1,0 +1,29 @@
+[
+    {
+        "age": null,
+        "album": "",
+        "author": "Engineezy",
+        "bookmarked": false,
+        "comments": [],
+        "date_created": "2026-12-31T16:53:24.840346+00:00",
+        "date_dead_since": null,
+        "date_published": "2026-12-31T15:00:59+00:00",
+        "description": "I flipped a coin 1000 times\n\u2022\u2022\u2022\nDownload Codex: https://chatgpt.com/download/?utm_source=creator&utm_campaign=youtube&utm_content=partnership-engineezy\n\u2022\u2022\u2022\nIt would have been crazy to do this manually, so I built a machine to do it for me with 1 motor to center the coin with an iris mechanism, and another to load a spring powered flipping mechanism. I used Codex to build an app that takes in the overhead camera feed and automatically recognizes if it\u2019s heads or tails, recording the stats in real time.\n\u2022\u2022\u2022\n@OpenAIDevs #ChatGPT_Partner #engineering #mechanism",
+        "id": 6847763,
+        "language": "en",
+        "link": "https://www.youtube.com/shorts/kwwwrrVcYQk",
+        "manual_status_code": 0,
+        "page_rating": 27,
+        "page_rating_contents": 86,
+        "page_rating_visits": 0,
+        "page_rating_votes": 0,
+        "permanent": false,
+        "source__id": 858,
+        "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCSksodwjNeOQ3Oywr1G4Nag",
+        "status_code": 0,
+        "tags": [],
+        "thumbnail": "https://i4.ytimg.com/vi/kwwwrrVcYQk/hqdefault.jpg",
+        "title": "Flipping a Quarter 1000 times",
+        "vote": 0
+    }
+]

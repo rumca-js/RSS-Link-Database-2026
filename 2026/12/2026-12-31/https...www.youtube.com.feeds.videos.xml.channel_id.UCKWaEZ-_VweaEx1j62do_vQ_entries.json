@@ -1,0 +1,29 @@
+[
+    {
+        "age": null,
+        "album": "",
+        "author": "IBM Technology",
+        "bookmarked": false,
+        "comments": [],
+        "date_created": "2026-12-31T14:14:18.938217+00:00",
+        "date_dead_since": null,
+        "date_published": "2026-12-31T12:00:14+00:00",
+        "description": "Learn more about Context Engineering here \u2192 https://ibm.biz/~55cXYdtv5\n\nAI coding agents need to divide work without losing context. Martin Keen explains how skills provide reusable instructions while subagents handle delegated tasks in separate context windows. Learn when to use skills, subagents, both, or neither to manage context and coordinate complex AI coding workflows.\n\n00:00 \u2013 Compare Skills vs. Subagents for AI Coding Agents\n00:36 \u2013 Understand the AI Agent Context Window\n01:30 \u2013 See How Agent Skills Work\n02:31 \u2013 Load Skills with Progressive Disclosure\n03:31 \u2013 Understand How Subagents Work\n04:07 \u2013 Give Subagents Separate Context Windows\n05:11 \u2013 Divide AI Coding Work Between Skills and Subagents\n06:51 \u2013 Delegate Codebase Exploration to a Subagent\n07:37 \u2013 Run Tests and Verify Results with Subagents\n09:21 \u2013 Combine Subagents with Specialized Skills\n10:08 \u2013 Decide When to Use Skills vs. Subagents\n12:00 \u2013 Choose Skills, Subagents, Both or Neither\n\nAI news moves fast. Sign up for a ",
+        "id": 6847730,
+        "language": "en",
+        "link": "https://www.youtube.com/watch?v=Ui3NfHhkhZI",
+        "manual_status_code": 0,
+        "page_rating": 27,
+        "page_rating_contents": 86,
+        "page_rating_visits": 0,
+        "page_rating_votes": 0,
+        "permanent": false,
+        "source__id": 432,
+        "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCKWaEZ-_VweaEx1j62do_vQ",
+        "status_code": 0,
+        "tags": [],
+        "thumbnail": "https://i2.ytimg.com/vi/Ui3NfHhkhZI/hqdefault.jpg",
+        "title": "Skills vs. Subagents: How AI Coding Agents Divide Work",
+        "vote": 0
+    }
+]

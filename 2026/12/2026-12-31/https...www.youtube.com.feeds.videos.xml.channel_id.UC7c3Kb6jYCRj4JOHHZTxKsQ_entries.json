@@ -1,0 +1,29 @@
+[
+    {
+        "age": null,
+        "album": "",
+        "author": "GitHub",
+        "bookmarked": false,
+        "comments": [],
+        "date_created": "2026-12-31T16:56:55.491458+00:00",
+        "date_dead_since": null,
+        "date_published": "2026-12-31T15:00:03+00:00",
+        "description": "When coding agents open more of your pull requests, who reviews them? In this GitHub Copilot Day session, David Apirian shows how Copilot code review looks well beyond the diff, reading an average of 73 additional files, following issue links, applying repository agent skills, and connecting to external tools via MCP. Learn what's now generally available, including the multi-model max tier, adaptive routing that automatically chooses between light, balanced, and max depth, and built-in security checks for vulnerable dependencies, unpermissive licenses, and exposed secrets. \n \nSpeaker: David Apirian, Copilot Code Review Lead, GitHub\n\n\u2014 CHAPTERS \u2014 \n\n00:00 The surge in pull request volume\n01:53 Deep repository context and agentic Review\n05:22 Multi-model max tier general availability\n07:05 Adaptive review mode and smart routing\n09:18 Built-in security and vulnerability scanning\n10:48 Automated verdicts and Code Review approvals\n12:54 Special adaptive review discount and conclusion\n\n#GitH",
+        "id": 6847764,
+        "language": "en",
+        "link": "https://www.youtube.com/watch?v=EfqaikDOvl0",
+        "manual_status_code": 0,
+        "page_rating": 27,
+        "page_rating_contents": 86,
+        "page_rating_visits": 0,
+        "page_rating_votes": 0,
+        "permanent": false,
+        "source__id": 1005,
+        "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC7c3Kb6jYCRj4JOHHZTxKsQ",
+        "status_code": 0,
+        "tags": [],
+        "thumbnail": "https://i2.ytimg.com/vi/EfqaikDOvl0/hqdefault.jpg",
+        "title": "How code review is changing | GitHub Copilot Day",
+        "vote": 0
+    }
+]
