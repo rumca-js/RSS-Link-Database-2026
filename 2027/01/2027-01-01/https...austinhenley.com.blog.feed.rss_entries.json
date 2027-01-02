@@ -1,0 +1,29 @@
+[
+    {
+        "age": null,
+        "album": "",
+        "author": null,
+        "bookmarked": false,
+        "comments": [],
+        "date_created": "2027-01-02T03:14:17.266540+00:00",
+        "date_dead_since": null,
+        "date_published": "2027-01-01T19:00:00+00:00",
+        "description": "<a href=\"https://austinhenley.com/blog/firstthirdbook.html\">https://austinhenley.com/blog/firstthirdbook.html</a>",
+        "id": 6848024,
+        "language": "en-us",
+        "link": "https://austinhenley.com/blog/firstthirdbook.html",
+        "manual_status_code": 0,
+        "page_rating": 29,
+        "page_rating_contents": 90,
+        "page_rating_visits": 0,
+        "page_rating_votes": 0,
+        "permanent": false,
+        "source__id": 25,
+        "source_url": "https://austinhenley.com/blog/feed.rss",
+        "status_code": 0,
+        "tags": [],
+        "thumbnail": null,
+        "title": "I finished the first third of my book, Challenging Programming Projects",
+        "vote": 0
+    }
+]

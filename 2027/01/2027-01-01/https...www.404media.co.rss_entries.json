@@ -1,0 +1,29 @@
+[
+    {
+        "age": null,
+        "album": "",
+        "author": "Samantha Cole",
+        "bookmarked": false,
+        "comments": [],
+        "date_created": "2027-01-01T13:48:34.363174+00:00",
+        "date_dead_since": null,
+        "date_published": "2027-01-01T13:00:00+00:00",
+        "description": "You showed up for your communities, for independent journalism, and for a good time.",
+        "id": 6847897,
+        "language": "en",
+        "link": "https://www.404media.co/our-favorite-moments-of-2026",
+        "manual_status_code": 0,
+        "page_rating": 29,
+        "page_rating_contents": 90,
+        "page_rating_visits": 0,
+        "page_rating_votes": 0,
+        "permanent": false,
+        "source__id": 5,
+        "source_url": "https://www.404media.co/rss",
+        "status_code": 0,
+        "tags": [],
+        "thumbnail": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/_MG_6572-1-1.JPG",
+        "title": "Our favorite moments of 2026",
+        "vote": 0
+    }
+]
